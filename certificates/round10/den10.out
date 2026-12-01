@@ -1,0 +1,11 @@
+height 1283/250 Gibbs 1 453/250 2449/1000 1449/500 normalized total error < 2/1000
+p 1 to 2 raw separation, millionths >= 468295
+p 2 to 3 raw separation, millionths >= 238329
+p 3 to 4 raw separation, millionths >= 136089
+p 4 to 17/4 raw separation, millionths >= 183420
+p 17/4 to 49/10 raw separation, millionths >= 8092
+p 49/10 to 5 raw separation, millionths >= 143853
+p 5 to 1283/250 raw separation, millionths >= 78237
+gamma=27/20; M>=2^(2^95) implies b>M^gamma; every M satisfies b>2^(-2^96)*M^gamma
+height 1283/250 Gibbs 1 453/250 2449/1000 1449/500 normalized total error < 2/1000
+additional G=1.353; raw surpluses in millionths [467295, 237123, 133997, 180971, 4764, 140955, 75339] ; common cost <2000 millionths

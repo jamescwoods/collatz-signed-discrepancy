@@ -1,0 +1,10 @@
+Exact signed determinant polynomials and Gaussian-integer Gram tests: t=2..5.
+Strict signed mixed-difference and size tests by r=1..13: 1890 3675 5355 6930 8400 9765 11025 12180 13230 14175 15015 15750 16380
+Checked 133770 adjacent differences on exact enclosed hostile curves.
+Exhaustive small fibers: orders 2..5, including coincident subset offsets.
+Direct exact trimmed-interval Vandermonde variance checks: 28
+Signed determinant factorizations and exact finite-interval checks for orders 1,4,9: 12
+Nonzero sum-zero integer shift polynomials in coefficient-box check: 1750
+Jitter/fiber nonattainment comparisons at p=143/10,25/2,4; through saturating r=14: 42
+4/3 nonattainment at a height under 11: p=207/20, all 14 rational tests.
+Optimal triangular group sizes D=256, m=0..12: [(), (2,), (2, 2), (3,), (2, 3), (2, 2, 3), (4,), (2, 4), (2, 2, 4), (3, 4), (5,), (2, 5), (2, 2, 5)]

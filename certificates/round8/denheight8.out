@@ -1,0 +1,5 @@
+all-piece envelope: breakpoints 12 minimum 1.276815015539391 least log(g) coefficient 1.641204840921073
+primitive positive synthetic cycles, stencil/shear combinations, modular endpoint identities, local height checks: 43 1032 23328 74056
+nonunit stencil coefficients, tested sheet fibers, genuine modular ambiguity: 12 6912 0
+prime-power root-hit checks / checks in the large-prime-power regime: 2928 1220
+actual and adversarial helical signed-mean/zero-extension energy checks: 120

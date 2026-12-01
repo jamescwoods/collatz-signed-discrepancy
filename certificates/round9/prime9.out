@@ -1,0 +1,3 @@
+2824 open-right fractional-part cells; negative interval [277/553,251/501).
+Safe-band checks including both endpoint offsets: 8 first (n,p,residual-degree,forbidden degree) (261, 521, 480, 500)
+Chebyshev lower coefficient exceeds 1/5000; applies n >= 2^60.

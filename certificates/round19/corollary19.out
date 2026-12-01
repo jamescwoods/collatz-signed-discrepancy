@@ -1,0 +1,7 @@
+M_0 = 72000000000; periods of at most 100 halvings: no positive cycle is a product of at most 41 pieces (L <= 340.625)
+M_0 = 72000000000; b(v) <= 2^100, |x*(v)| <= 2^100: no positive cycle is a product of at most 41 pieces (L <= 281.625)
+M_0 = 137500000000; periods of at most 100 halvings: no positive cycle is a product of at most 42 pieces (L <= 345.375)
+M_0 = 137500000000; b(v) <= 2^100, |x*(v)| <= 2^100: no positive cycle is a product of at most 43 pieces (L <= 286.375)
+M_0 = 16384; periods of at most 100 halvings: no cycle of either sign is a product of at most 8 pieces (L <= 318.125)
+M_0 = 16384; b(v) <= 2^100, |x*(v)| <= 2^100: no cycle of either sign is a product of at most 9 pieces (L <= 200.625)
+Corollary 1.10 certified

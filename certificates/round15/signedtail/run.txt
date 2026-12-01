@@ -1,0 +1,7 @@
+height exponents 5.054325 and 5.05434, entropy budget bits 21 pressure ceiling per million 100970
+classical 8711/20000 202173/40000 costs/1e7 [12541752] bits by row [10502380, 8575655, 17002078, 3640809, 8182047, 10378815, 4736167, 757713, 1458005, 15595, 3822303, 993323]
+classical 217809/500000 202173/40000 costs/1e7 [12543354] bits by row [10498781, 8567216, 16992335, 3628981, 8166737, 10362800, 4719270, 743010, 1442963, 369, 3804573, 972881]
+occupancy 1 alpha 687/10000 upper rate per million 313287 available 313530
+occupancy 2 alpha 1349/20000 upper rate per million 313354 available 313530
+all finite partition comparisons 64
+opposite-sign four-time residue checks 4096

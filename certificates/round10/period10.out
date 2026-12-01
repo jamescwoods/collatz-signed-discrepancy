@@ -1,0 +1,9 @@
+m<2^20, universal b<=1201, surviving reduced periods 975 max full-period bound and reduced period (15601, 15601)
+d 5 M <= 294 ; extreme upper-certificate (b,m,least k in class) 5 294 466
+d 7 M <= 506 ; extreme upper-certificate (b,m,least k in class) 7 253 401
+d 11 M <= 198 ; extreme upper-certificate (b,m,least k in class) 11 99 157
+d 13 M <= 169 ; extreme upper-certificate (b,m,least k in class) 13 169 268
+d 295 M <= 478 ; extreme upper-certificate (b,m,least k in class) 295 239 379
+d 1201 M <= 479 ; extreme upper-certificate (b,m,least k in class) 1201 479 761
+continued-fraction bands for all b<=1201: 102 with >=1 guarded bit
+large m >= 2^262144 local rank entropy surplus (bits) 96390 10497

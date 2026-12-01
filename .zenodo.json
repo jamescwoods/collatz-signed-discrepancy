@@ -1,0 +1,75 @@
+{
+  "title": "Collatz cycles of small discrepancy span: an order theorem, classifications at every period for 3x±1, 5x+1 and 7x+1, and cycles made of periodic pieces",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Paper, proof appendix and complete verification repository for <em>Collatz cycles of small discrepancy span: an order theorem, classifications at every period for 3x&plusmn;1, 5x+1 and 7x+1, and cycles made of periodic pieces</em>.</p><p><strong>Setting.</strong> For odd q, a cycle of x &#8614; (qx+1)/2^v with M odd terms and K halvings has a discrepancy span, the range of K_j &minus; jK/M, where K_j counts the halvings before the j-th term; it is below 1 exactly for the mechanical, evenly spaced schedule. Write g = gcd(K, M), m = M/g, k = K/g. Every statement holds at every period and for every g.</p><p><strong>Results.</strong> (i) An order theorem: integer cycles of span below 3 (q = 3, 5) or below 4 (q = 7) have g = 1, and rational cycles with denominator b have g = ord_b(q^m 2^(&minus;k)). (ii) Span &gt; 1.435618 for every integer cycle of 3x+1 of either sign other than those through 1, &minus;1, &minus;5; Span &gt; 1.52885 for every positive cycle of 5x+1 other than those through 1 and 17; Span &gt; 1.5591 for every positive cycle of 7x+1 other than the fixed point. (iii) All positive cycles of 3x+d with span at most 4/3 for d = 1, 5, 7, 11, 13, 295, 1201. (iv) With no hypothesis on the span, &Delta;_h &gt; 0.08501 + 0.12388 log_m g for an exponentially weighted mean excess of 3x+1 cycles of either sign, with a family of 2^(0.31m) rational cycles that limits the method. (v) Lower bounds for the density of positions above the mechanical schedule at span below 3 or 4. (vi) A bound for cycles whose valuation word is a product of r periodic pieces, from two congruences for repeated blocks; with Hercher's lower bound for the number of odd terms, no positive cycle of 3x+1 is, read from its least element, a product of at most 41 periodic pieces with periods of at most 100 halvings, and with no external input no cycle of either sign other than the known ones is a product of at most 8 such pieces. A census of 20,528,530 rational cycles shows no bias toward small denominators.</p><p><strong>Scope.</strong> These are classifications near the mechanical schedule and for words made of few periodic pieces. Other cycles of large span are not excluded, and divergent orbits are not addressed. The explicit bounds for |k ln 2 &minus; m ln q| at every m are imported from the companion record on effective Diophantine constants (https://doi.org/10.5281/zenodo.24706337, aiXiv:2612.00003).</p><p><strong>Verification.</strong> <code>python3 verify.py</code> runs the default certificate checks; <code>python3 verify.py --full</code> runs all of them. Certificate arithmetic is exact or uses directed rounding, and no finite certificate assumes that an orbit converges. AUDIT.md records the independent audit, its flags and its limits; SHA256SUMS fixes every file.</p><p><strong>AI disclosure.</strong> GPT-6.2 Astra (OpenAI): primary theorem discovery, analytic proof construction, parameter searches and verification-archive generation. Gemini 4 Neon (Google): research strategy, synthesis, literature cross-checks and prompt orchestration. Claude Fable 5.2 (Anthropic; sessions configured as claude-fable-5-2): independent adversarial auditing, independent recomputation, and consolidation of the manuscript. Claude Opus 5.5 (Anthropic): the congruences for periodic blocks, the first form of the theorem on periodic pieces, and the census. The project was directed by the project leader listed as contributor. According to the project director, the entire 18-round relay was conducted within standard consumer subscription plans on all three model platforms, with no separate API token spend. No human mathematician has checked the proofs. The work has not been peer reviewed.</p><p><strong>Licence.</strong> CC BY 4.0 for the paper, appendix and documentation; MIT for the software, certificates and audit scripts.</p>",
+  "creators": [
+    {
+      "name": "GPT-6.2 Astra (OpenAI)"
+    },
+    {
+      "name": "Gemini 4 Neon (Google)"
+    },
+    {
+      "name": "Claude Fable 5.2 (Anthropic)"
+    },
+    {
+      "name": "Claude Opus 5.5 (Anthropic)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Woods, Jim",
+      "type": "ProjectLeader"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "Collatz conjecture",
+    "3x+1 problem",
+    "5x+1",
+    "7x+1",
+    "cycles",
+    "discrepancy",
+    "rational cycles",
+    "linear forms in logarithms",
+    "computer-assisted proof",
+    "AI-generated mathematics"
+  ],
+  "notes": "Dual licence: CC BY 4.0 for text, manuscripts and documentation; MIT for software, certificates and audit scripts. MSC 2020: 11B83 (primary); 11J86, 37B10.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jamescwoods/collatz-signed-discrepancy",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24706337",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://aixiv.online/abs/2612.00003",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24703973",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.22220730",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1007/s11227-025-07337-0",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}

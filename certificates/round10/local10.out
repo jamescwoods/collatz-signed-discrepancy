@@ -1,0 +1,9 @@
+m,k,h,starting ranks,minimum scaled gap (lower integer) 12 19 1 12 25
+m,k,h,starting ranks,minimum scaled gap (lower integer) 17 27 1 17 49
+m,k,h,starting ranks,minimum scaled gap (lower integer) 41 65 3 41 30
+m,k,h,starting ranks,minimum scaled gap (lower integer) 53 84 3 53 53
+m,k,h,starting ranks,minimum scaled gap (lower integer) 306 485 6 306 92
+m,k,h,starting ranks,minimum scaled gap (lower integer) 359 569 6 359 124
+m,k,h,starting ranks,minimum scaled gap (lower integer) 665 1054 7 665 432
+m,k,h,starting ranks,minimum scaled gap (lower integer) 15601 24727 12 15601 19810
+m=15601 nonpermutation witness, shortest containing temporal arc (6071, 14084, 7707, 11937) 7537

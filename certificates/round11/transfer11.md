@@ -1,0 +1,46 @@
+# Legal excesses of unbounded height
+
+Write θ=log₂3, c=2−θ, c_m=2−k/m, where k/m=K/M is reduced. Normalize height at its minimum. Use the exact lifted recurrence of mean11.md. The normalized phase x=i/m advances to x+c_m modulo one. Write d=2−1_{x+c_m≥1}. An excess word e is allowed whenever all its entries are nonnegative integers and d+e_next−e≥1. Define w(x,e)=2^x(2^e−1). The cycle average of w is Δh. No maximum-height or period-gcd restriction is imposed.
+
+**Theorem.** Every nontrivial primitive positive integer 3x+1 cycle has Δh>.083, hence also the buffered Δh>.082. For all coprime k,m tending to infinity with k/m>θ and k/m→θ, there are at least 2^(.31m) positive primitive rational cycle necklaces with these same k,m and Δh<.084 once m is sufficiently large. The latter is an obstruction to using only an entropy demand of about .309 bits per position together with the local positivity of valuations. It imposes no claim about the denominators of this family. Both assertions allow every internal factor to vary.
+
+## Weight inequality
+
+For integer cycles, the banked minimum-element bound x_min>285820186 implies 0<k/m−θ<1/[3 x_min ln 2] by multiplying around the cycle. Hence |c_m−c_ref|<2·10⁻⁹ for c_ref=.4150374993, and 0<c_m<1/2. The effective small-period sieve gives m≥2^14. Each phase is visited exactly g times over the full primitive period. Set λ=5/2, and for a given starting phase x let Z_N(x) be the sum over all locally allowed N-letter words of 2^(−λ∑w(x_t,e_t)).
+
+Partition starting phases by the N base-clock cuts and H extra equally spaced cuts. Including the last wrap if required changes this at most to N+1+H cells as used in mean11.md. For each time t in a fixed cell replace the phase cost 2^{x_t} by its supremum in the cell. All d_t now remain known, all cost multipliers weakly increase, and each increases by a factor at most 2^(1/H) because no wrap occurs in the interior at that time. The partition function with increased costs is at most Z_N(x) for every actual x in the cell. Gibbs' inequality on the countable word alphabet therefore yields
+
+    H(valuation factor | cell) ≤ H(excess word | cell)
+       ≤ F_m(N) + λ 2^(1/H) N Δh,     F_m(N)=(1/m)∑_i log₂ Z_N(i/m).
+
+The factor uses N−1 valuations. Expectations involve every time precisely once per shift because the sample is uniform on the full orbit. In particular the estimate does not require the excess to be a function of the rank. The sums defining the Gibbs probability converge since w(x,e)≥2^e−1.
+
+**Single end cost.** At activity λ, the sum of weights at one site over all positive values is at most U=2^(−λ)+2^(−3λ)/(1−2^(−4λ))<1 (gaps between successive exponents starting at e=2 are at least 4). For any consecutive windows V,W, delete the terminal positive run in V, filling it with zeros. The predecessor is zero or absent. Every outgoing clock permits zero followed by any nonnegative value. The repaired word is legal, is compatible with arbitrary W, and for a run length h the possible original words have total weight at most U^h times that of the repaired word. Consequently
+
+    (1−U)Z_V Z_W ≤ Z_VW ≤ Z_V Z_W.
+
+Apply these bounds in the two ways of partitioning a window of length NL into windows of length N or L, and use stationarity of the uniform rank. With s=−log₂(1−U) one gets F_m(N)≤(N/L) F_m(L)+(1−1/L)s, for any N,L even when L>N. We certify s<.290528.
+
+## Exact 128-site estimate
+
+Take L=128 and G=2048. Sample U₀ uniformly on [0,1); the initial actual phase floor(mU₀)/m is uniform on its lattice. For U₀ in [j/G,(j+1)/G), its lifted phase at time t is in
+     
+    [(j/G)+tc_ref−E, (j+1)/G+tc_ref+E],   E=2^(−14)+L·2·10^(−9).
+
+Round these endpoints outwards to multiples of 1/G. If they are in different unit intervals, allow the minimum reduced phase 0. Otherwise use the lower endpoint modulo 1. For the clock leading into the current site, if the integer part of the upper previous endpoint is strictly smaller than that of the lower current endpoint, there was a wrap and d=1. In all other cases allow d=2. Both relaxations can only increase Z.
+
+Cap all letters e≥2 to a single symbol 2. Capping preserves legality because the permitted one-step fall is d−1≥0. Use weight 1 for symbol 0, weight 2^(−λ2^x) for symbol 1, and at symbol 2 use 2^(−3λ2^x)/(1−2^(−4λ)) to dominate the total fiber weight. This gives a finite three-entry row vector at each site. When d=1 the predecessors of a symbol s are e≤s; when d=2 they are e≤s+1. The verifier sums the resulting vectors after 128 terms and integrates their log₂ via the 2048 equal weights. It proves F_m(128)/128<.100970 for all allowed m,k. All recurrence products are rounded upwards on a 44-bit grid. Power tables use a 90-bit directed lower approximation to 2^(1/n), found by a certified integer nth-power comparison. The upper logarithm uses a mantissa rounded upwards to 14 bits, followed by a 4096th-power integer bit length. The use of a floating-point seed for the root is immaterial: the initial bracket and each bisection decision are verified with integer powers.
+
+If Δh≤.083, the total per-step charge at H=64 is <.312 and at H=16384 it is <.308484 using 2^(1/H)≤1+1/H. The additive cost is <.291 bits. At the buffered .082 these ceilings are .309173 and .305982. The mean11.md finite certificate proves respective lower bounds .32N+1 in the finite bridges and .3086N+1 in the infinite tail. This gives strict contradictions in all periods.
+
+## Near-optimality of the single-factor cost
+
+Here we construct a legal countermodel to the proposed entropy demand at Δh=.084. It consists entirely of actual positive rational words: the missing integer-endpoint hypothesis is essential. For c_m near c, clock-one edges start in [1−c_m,1) and end in [0,c_m). Since c_m<1/2 these edges are disjoint. At each edge choose the pair 00,01,11 independently. At every remaining site (phase in [c_m,1−c_m)) choose a singleton 0 or 1 independently. Keep e zero on the whole atom containing rank zero. This guarantees exact normalization min H=0. Set desired probabilities separately for each atom as follows.
+
+Let c₀=c_ref−2·10⁻⁹, c₁=c_ref+2·10⁻⁹. Use positive activity only for singleton phases in [c₁,1−c₁) and paired-atom initial phases in [1−c₀,1); set both endpoints of any other paired atom to zero. For each bin j=0,...,G−1 define z_j=73 W_{j,1}/(72·2^44) where W is the actual integer table from the 128-site verifier. These are rational parameters of our choosing. Within bin [a,b)=[j/G,(j+1)/G) take singleton odds z=z_j. At an active pair take v=z_{j'} with j'=max(0,floor((a+c₀−1)G)). Give 00,01,11 respective probabilities proportional to 1,v,zv. The single site weight for expected Δh is ≤2^b. At a pair use ≤2^b for the first and ≤2^((ceil((b+c₁−1)G))/G) for the second. For the entropy use −∑P log₂ P with a directed upper logarithm of each P. The program weights by the lengths of intersections of the bins with the stated two active intervals (exact rational lengths). The upper bounds for the costs 2^(j/G) use the directed lower floor plus 2 grid units: after ≤G multiplications the total unscaled error before rounding to the final F=8192 grid is ≤6G/2^90, so this covers all roundoff.
+
+The finite evaluation bounds the continuum mean cost by .083947 from above and the entropy by .310070 from below. The same inequalities hold up to o(1) on the discrete phases for every specified coprime sequence: all integration intervals are fixed finitely many rational intervals, the count in each differs from its length times m by at most two, and the rank-zero deletion affects at most two letters. The clocks satisfy c₀<c_m<c₁ eventually. Contributions of distinct atoms to total cost and information −log₂P(word) are independent, uniformly bounded variables, so both per-site averages concentrate within any fixed positive tolerance using Chebyshev's inequality. With probability tending to 1 the realized word has Δh<.084 and information greater than (.31+ε)m for, for example, ε=.00002. A collection of probability 1−o(1) whose words each have mass ≤2^−((.31+ε)m) contains ≥2^(.31m) words even after dividing by the possible m rotations for sufficiently large m.
+
+Finally set δ_j=d_j+e_next−e_j. Each is positive; their sum is k. Starting at rank zero, the resulting heights mK_j−jk are precisely i_j+me_j. All these valuation words have least period m since gcd(k,m)=1. Each gives the positive odd-over-odd rational cycle point C/(2^k−3^m), with C=∑_{j=0}^{m−1}3^(m−1−j)2^K_j and positive denominator. Each cyclic numerator is odd and the affine recurrence holds after rotating the word, so its valuations are exactly the prescribed ones. Distinct assignments at the fixed zero rank give distinct valuation words since the successive excess differences and e_0=0 recover all e. This proves the claimed exponential rational family. It limits the argument based on the single mean entropy budget and local clocks; it makes no assertion about what an arithmetic argument for positive integers can force.
+
+Finite tests compare the partition seam and alphabet cap with brute force on variable rational site activities, then construct and advance all locally legal binary rational words on the listed small coprime slopes. See transfer11.out.

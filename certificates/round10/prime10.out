@@ -1,0 +1,6 @@
+symmetric denominator tests p>7: 722 including p^t for t>1: 11
+p in (n,2n], vanishing at both endpoints for all odd n<=81: [(21, 23), (77, 103)]
+upper-edge positive integer residue checks: 402 first tested d=3 prime beyond 200^3: 8000023
+mu 33/8 LCM prefactor bits 49100 h,j,s 40895843/10000000 84347481/5000000 104795421/5000000 all-m form prefactor bits 251710
+mu 25781/6250 LCM prefactor bits 150000 h,j,s 5112017/1250000 168694669/10000000 104795421/5000000 all-m form prefactor bits 768816
+round-9 single-integral majorants at ideal lcm growth: exponent > 4.1249

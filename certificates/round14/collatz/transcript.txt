@@ -1,0 +1,22 @@
+3 -1 period 1 gcd 1 span 0 alpha 0 word [1]
+3 -5 period 2 gcd 1 span 1/2 alpha 0 word [1, 2]
+3 -17 period 7 gcd 1 span 17/7 alpha 4/7 word [1, 1, 1, 2, 1, 1, 4]
+3 1/5 period 1 gcd 1 span 0 alpha 0 word [3]
+3 19/5 period 3 gcd 1 span 4/3 alpha 1/3 word [1, 1, 3]
+3 23/5 period 3 gcd 1 span 2/3 alpha 0 word [1, 2, 2]
+3 2471/295 period 6 gcd 2 span 1 alpha 1/6 word [2, 2, 2, 1, 2, 1]
+3 3293/1201 period 7 gcd 1 span 9/7 alpha 2/7 word [3, 2, 1, 2, 2, 2, 1]
+5 1 period 2 gcd 1 span 3/2 alpha 1/2 word [1, 4]
+5 17 period 3 gcd 1 span 4/3 alpha 1/3 word [1, 3, 3]
+5 13 period 3 gcd 1 span 8/3 alpha 2/3 word [1, 1, 5]
+q3 unrestricted D > 2107/25000 + 12423/100000 log_m(g); entropy tail bits 16 pressure spare /1e9 8675
+q3 complementary D > 8501/100000 + 3097/25000 log_m(g); sparse tail bits 21
+q5 alpha2 alpha3 Delta 1073/50000 911/50000 2873/100000 tail bits [1615, 2040, 3596]
+classical 8711/20000 202173/40000 costs/1e7 [12541752] bits by row [10502380, 8575655, 17002078, 3640809, 8182047, 10378815, 4736167, 757713, 1458005, 15595, 3822303, 993323]
+independent exact Python/C++ block prices agree 96 .52865
+independent exact Python/C++ block prices agree 65 .527
+five 10573/20000 cap 15518737/1000000 block 3072 mean prices /100000 [52866, 101291, 131389, 154156, 170334, 179265, 186812, 194107, 199641, 204970, 207420, 209703, 212072, 214426, 216662] certified bits 8825
+classical 217809/500000 202173/40000 costs/1e7 [12543354] bits by row [10498781, 8567216, 16992335, 3628981, 8166737, 10362800, 4719270, 743010, 1442963, 369, 3804573, 972881]
+five 10577/20000 cap 15518737/1000000 block 4096 mean prices /100000 [52886, 101329, 131438, 154214, 170398, 179328, 186874, 194169, 199703, 205026, 207469, 209747, 212112, 214461, 216694] certified bits 143
+five 10573/20000 cap 1565501/100000 block 3072 mean prices /100000 [52866, 101291, 131389, 154156, 170334, 179265, 186812, 194107, 199641, 204970, 207420, 209703, 212072, 214426, 216662] certified bits 8825
+five 10577/20000 cap 1565501/100000 block 4096 mean prices /100000 [52886, 101329, 131438, 154214, 170398, 179328, 186874, 194169, 199703, 205026, 207469, 209747, 212112, 214461, 216694] certified bits 143

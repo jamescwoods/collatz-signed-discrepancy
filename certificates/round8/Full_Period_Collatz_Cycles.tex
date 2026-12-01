@@ -1,0 +1,153 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.75in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,microtype,hyperref}
+\microtypesetup{expansion=false}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\emergencystretch}{1.5em}
+\definecolor{ink}{RGB}{23,70,75}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Full-period discrepancy bounds for Collatz cycles}}
+\newcommand{\head}[1]{\par\smallskip{\Large\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\lbl}[1]{\par\smallskip\textbf{#1.}\quad}
+\newcommand{\Sp}{\operatorname{Span}}\newcommand{\ord}{\operatorname{ord}}\newcommand{\lo}{\log_2}
+\newcommand{\E}{\mathbb E}\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}
+\begin{document}
+{\small\scshape Discrete number theory\hfill Round 8}\par\hrule\medskip
+{\LARGE\bfseries\color{ink} Full-period discrepancy bounds for Collatz cycles\par}\medskip
+\textbf{Every nontrivial primitive positive integer $3n+1$ cycle has discrepancy span greater than $3343/2500=1.3372$ at every period, for arbitrary $\gcd(K,M)$.}
+
+\head{1. Three conclusions and an order identity}
+Let $x_{j+1}=(3x_j+1)/2^{\delta_{j+1}}$ be a primitive cycle of odd-over-odd rationals, with $M$ distinct odd states. Write $K_j=\sum_{h=1}^j\delta_h$, $K=K_M$, $g=\gcd(K,M)$, $m=M/g$, $k=K/g$. The span is the range of $K_j-jk/m$ over a period. The odd denominator $b$ in lowest terms is the same at every state: division by powers of two preserves its odd part and each denominator divides the preceding one. The cycle equation gives $b\mid 2^K-3^M$, hence $\gcd(b,6)=1$.
+\begin{center}\small\begin{tabular}{p{.54\linewidth}p{.36\linewidth}}\toprule
+Setting & Conclusion\\\midrule
+Nontrivial positive integer cycle, every $M$ & $\Sp>3343/2500$\\
+Same, sufficiently large $M$ & $\Sp>28537/20000=1.42685$\\
+Positive rational cycle, $\Sp\le4/3$, sufficiently large $M$ & $b>M^{798/625}=M^{1.2768}$\\\bottomrule
+\end{tabular}\end{center}
+The last two onsets are unspecified. In all three statements $M$ counts the odd states of the \emph{full} primitive cycle. There is no interval restriction. The first assertion has neither an unspecified onset nor a minimum-period hypothesis from Hercher.
+
+\lbl{Rank and denominator} Rotate first to a minimum of $mK_j-jk$ and fix this height origin. Write $mK_j-jk=i_j+me_j$ with $0\le i_j<m$. Then $i_j=(-jk)\bmod m$, $e_j\ge0$, and $i_j/m+e_j\le\Sp$. Write $p_j=bx_j$ and $Y_j=2^{e_j}p_j$. Successive ranks are $i'=(i-k)\bmod m$. Setting $d_i=(k+i'-i)/m$ gives
+\[
+ 2^{d_i}Y_{j+1}=3Y_j+b2^{e_j}. \tag{1}
+\]
+Indeed $\delta_{j+1}=d_i+e_{j+1}-e_j$. From $Y_j$ one recovers $e_j$ by its 2-adic valuation, and then $p_j$. All $M$ values of $Y_j$ are distinct.
+
+\lbl{Order theorem} For signed cycles of $qx+1$, $q\ge3$ odd, if $2^{\max e_j}-1\le q$, then
+\[
+ g=\ord_b(q^m2^{-k}),\qquad \ord_1(\cdot)=1. \tag{2}
+\]
+At one rank and residue modulo $b$, different $Y_2>Y_1$ differ by at least $b$. By (1) with $q$ in place of 3 their successors have scaled difference at least $qb-b(2^{\max e}-1)\ge0$. Successors are distinct, so order is strict. In one lap of $m$ steps, $\sum d_i=k$; thus rank returns and residues are multiplied by $u=q^m2^{-k}$. Each $Y_j$ is a unit modulo $b$. Closure gives $s=\ord_b(u)\mid g$. After $s$ laps each finite rank-and-residue class maps injectively into itself in increasing order, so its permutation is the identity. Primitivity gives $gm\mid sm$, proving (2). In particular every signed integer $3n+1$ cycle of span $<3$ has $g=1$, including the boundary case $\max e=2$.
+
+\newpage
+\head{2. Reduced heights and the centered lap}
+\lbl{Cycle height} For a positive cycle set $\Lambda=k\ln2-m\ln3>0$. The product over all steps gives $g\Lambda=\sum_{j<M}\ln(1+1/(3x_j))$. Since $\ln(1+t)\le t$ and $\ln v\ge1-1/v$ for $v\ge1$,
+\[
+ x_{\min}\le \frac{m}{3\Lambda}\le\frac{m2^k}{3(2^k-3^m)}.
+\]
+At any rotation, prefix sums are bounded by $jk/m+\Sp$. The cycle numerator is therefore at most $2^{\Sp}\sum_{j<M}3^{M-1-j}2^{jk/m}$. Summing the geometric progression cancels $2^K-3^M$ and gives
+\[
+ x_{\max}\le\frac{2^{\Sp}}{2^{k/m}-3}\le\frac{2^{\Sp}m}{3\Lambda}.\tag{3}
+\]
+In a nontrivial positive integer cycle each $x_j>1$. The geometric mean of $3+1/x_j$ is $2^{k/m}$, strictly between 3 and 4. Neither $m=1$ nor $m=2$ admits an integer $k$ in that range.
+
+\lbl{One representative of every rank} Set $h_j=2^{i_j/m+e_j}$, $z_j=h_jx_j$, $a=3\,2^{-k/m}$. Then $z_{j+1}=a(z_j+h_j/3)$ with $0<a<1$. Iteration around the cycle expresses $(1-a)z_j$ as a convex average of $ah_t/3$. Subtracting in the recurrence gives
+\[
+ |z_{j+1}-z_j|\le a(2^{\Sp}-1)/3.\tag{4}
+\]
+The $m$ consecutive times $-\lfloor m/2\rfloor,\ldots,\lceil m/2\rceil-1$ contain each rank once because $(k,m)=1$. They have distinct states by primitivity. For $j(i)$ the representative, $X=x_0$ and $y_j=Y_j/b$, (4) gives
+\[
+ |y_{j(i)}-X2^{-i/m}|\le m(2^{\Sp}-1)/6\le m/2\quad(\Sp\le2).\tag{5}
+\]
+In particular $x_{j(i)}\le z_{j(i)}\le X+m/2$. The same estimate for $y$ holds centered at \emph{any} rank-zero visit, taking $X=z_{j(0)}$. In the rational proof choose a rank-zero visit within $m/2$ steps of the maximum of $z$. Every ordinate $y_j$ is then at most $X+m/2$ globally. The fixed height origin continues to define the ranks and lifts.
+
+\lbl{Short case and historical bits} The terminal spacing argument (Mahler, as credited in \href{https://rstation.ai/problems/collatz/papers/205}{paper 205}, Lemma 3.4) applies here. Identical length-$\ell$ valuation factors at two positions give $3^\ell\mid p'_{\mathrm{out}}-p_{\mathrm{out}}$ by the affine iteration. The nonzero difference is even. Hence if $2\cdot3^\ell\ge b(X+m/2)$ the centered terminal states have distinct preceding factors, including when $X<m$. The same holds for all $M$ terminals with the global choice of $X$. At span $\le1+\beta<2$, a bit $e_j=1$ requires $0\le i_j\le\lfloor\beta m\rfloor$. The fraction eligible is $\beta_m=\min(1,(\lfloor\beta m\rfloor+1)/m)$. For a backward time $t$ the field is $i\mapsto e_{j(i)-t}$ on the actual cycle; repeating the terminal mask can give the wrong bit. The rotated eligibility interval and the clock determine at most $3(\ell+1)$ circular phase cells (base wrap cuts are shared by consecutive times). In each cell encode only the eligible bits, including both endpoints. A uniform full-cycle terminal therefore gives
+\[
+ \lo M\le\lo(3(\ell+1))+\beta_m(\ell+1).\tag{6}
+\]
+
+\newpage
+\head{3. The missing lap information for rational cycles}
+By (2), one rank contains $g$ different residues forming a coset of $\langle u\rangle$ modulo $b$, $u=3^m2^{-k}$. A single centered lap only supplies $\log_2 m$ bits of rank. We recover almost all the additional $\log_2 g$ bits from the \emph{highest} difference in the Round 7 signed sum.
+
+\lbl{A temporal lift of one rank} For $m>1$ choose $0\le\tau<m$ with $-k\tau\equiv1\pmod m$. Choose $s$ uniformly from $0,\ldots,R-1$ and put
+\[
+ T_s=\tau+sm,\qquad v_s=3^{T_s}2^{-(kT_s+1)/m}\pmod b .
+\]
+We have $v_s=v_0u^s$ and $v_s^m=u^{T_s}/2$. If $i+h<m$, shifting a time of rank $i$ by $hT_s$ advances it to $i+h$. The clock sum is $(khT_s+h)/m$ by telescoping. Formula (1) therefore multiplies the residue by $v_s^h$.
+
+\lbl{How much a difference can cancel} Up to sign and a monomial, a Round 7 stencil of order $a$ is $P(Z)=\prod_{j=1}^a(Z^{h_j}-1)$, $1\le h_j\le H$, with $H$ fixed for fixed sampling width. For fixed rank $i$ and shifts, running the terminal stencil at the $g$ choices of lap gives residues
+\[
+            Y_{j(i)}u^l P(v_s)\pmod b,\qquad 0\le l<g. \tag{7}
+\]
+Write $d_s=\gcd(P(v_s),b)$. The multiplicity of (7) is $g/\ord_{b/d_s}(u)\le d_s$: at most $d_s$ units modulo $b$ lift the identity modulo $b/d_s$. Zero residues are included by the modulus-one convention.
+
+For any integer $B\ge2$ and prime power $p^j\mid b$, put $d=\ord_{p^j}(u)$. If $p^j\mid v_s^h-1$ and $d<B$, raising $v_s^m=u^{T_s}/2$ to $hd$ gives $p^j\mid 2^{hd}-1$. All such low-order contributions for one factor divide the fixed product $Q=\prod_{1\le h\le H,\,1\le d<B}(2^{hd}-1)$. If $d\ge B$, the eligible $s$ form at most one class modulo $d/\gcd(d,h)$, since $v_s=v_0u^s$. Their probability is at most $H/B+1/R$. Summing $\lo p$ over all prime powers dividing $b$, then over factors, proves
+\[
+ \E_s\lo d_s\le a\lo Q+a(H/B+1/R)\lo b .\tag{8}
+\]
+This estimate is uniform over the admissible stencils and includes repeated factors.
+
+\lbl{Why the extra lap does not swamp the geometric signal} Write $t=2^{-1/m}$. Sample the terminal center $J$ uniformly among all $g$ copies of its rank; evaluate each stencil term at $J+hT_s$. For fixed sampling width and $R$ the time displacement is $O(m)$. By (4) and absence of rank wrap inside a trimmed cell,
+\[
+ P(\text{shift by }T_s)y_J=t^iP(t)z_J+O(m)
+                           =t^iP(t)X+O(m+M/m^a).
+\]
+Indeed $|z_J-X|=O(M)$ and $|P(t)|=O(m^{-a})$. Constants depend on the fixed stencils and $R$ only. When $a\ge1$ and $M\le m^2$, the error is $O(m)$ even for $a=1$. Lower-order terms stay on the centered lap and obey (5).
+
+\newpage
+\head{4. Entropy and the full-period denominator}
+Take $r=2,3,4$ levels of orders $0,\ldots,r-1$ and independent base ranks in one trimmed backward cell. Only the highest level uses the full-cycle time shift of p. 3. The integer sum $V$ of the signed $Y$ terms, its cell and the signed bit $W$ at each backward step obey the linear recurrence (1) with additive term $b(1+W)$. Thus the cell and the $\ell$ marks determine $V\bmod 3^\ell$. Taking $3^\ell>2^{r+1}b(X+m)$ recovers $V$ by size.
+
+\lbl{Upper entropy} At a given backward time use the full time field of centered bits $e_{j-t}-1/2$ restricted to the $g$ copies of the cell, extended by zero elsewhere in $\Z/M\Z$. Translation by $T_s$ acts unitarily on this group. On a Fourier character its multiplier is a unit complex number, so the same uniform pair or determinant second-moment bound as on one lap applies for \emph{each} $s$. The zero-extended squared norm is $g|C|/4$, and the number of trimmed terminal choices is $g|C'|$. The finite-boundary factor is exactly $|C|/|C'|$. All shifted ranks sampled inside $C'$ remain in $C$. The mean of the highest signed level is zero by the interchange of columns or pair orientation, independently of the lower levels conditional on the cell and $s$. The unchanged signed term counts are $3,7,13$. The Round 7 finite-support Gibbs bound consequently gives per-step entropy at most $(1/3+o(1))h_r$ on averaging across cells and taking first $m\to\infty$, then sampling width to infinity. Here
+\[
+ (h_1,h_2,h_3,h_4)=(1,1.811278126,2.447753933,2.897193197).
+\]
+The reference proof and exact constants are included in \texttt{round7/asym7.md}. Conditioning on $s$ is harmless in both upper and lower estimates.
+
+\lbl{Lower entropy} Suppose $p=\lim\log_m\max(m,X)$ along a subsequence. For fixed shifts, the order-$a$ model $Xt^iP_a(t)$ has adjacent spacing $\gg X/m^{a+1}$, since $|P_a(t)|\asymp m^{-a}$. Once earlier ranks are known, the residue of the real sum after subtracting their values differs from this model by $O(m+X/m^{a+1})$ by (5) and p. 3. Each next center therefore has $O(1+m^{a+2}/X)$ candidate ranks. On the Round 7 range $p\ge r$, the surviving rank entropy in units of $\lo m$ is $L_r(p)=\min(r,p-1)$; lower levels with $a+2\le p$ cost $o(\lo m)$. When all ranks are given, subtract the exact lower levels. By (7) at most $d_s$ terminal laps remain. Trimming and cell specification cost $o(\lo m)$ at fixed shifts since there are $O(\ell)$ cells and $\ell=O(\log m)$ under the contrary polynomial-denominator hypothesis and $M\le m^2$. After averaging, (8) recovers the extra $\lo g$ up to $o(\lo m)$ in the iterated-limit sense: for any fixed sampling width take $B,R$ arbitrarily large after passing to the large-$m$ inequality. For $r=1$, (6) supplies $L_1=1$ and the same lap term directly.
+
+\lbl{Exponents} Let $v=\lim\log_m g$, $t_b=\lim\log_m b$. For $m\to\infty$, $M\le m^2$ and $k<2m$, (3) and Bondareva--Luchin--Salikhov give $1\le p\le5.116201$. Combining both entropy estimates gives $t_b\ge3\lo(3)(L_r(p)+v)/h_r-p$. At $v=0$ the crossover minima of the Round 7 envelope are $1.9436093,1.5475199,1.2768150$ (rounded down); its top endpoint gives $1.4486183$. Every participating line has $v$-slope $3\lo(3)/h_r>1.2768$. Hence $t_b>1.2768(1+v)$, contradicting $b\le M^{1.2768}$. If $M\ge m^2$, (6) alone yields $\liminf\log_M b\ge3\lo(3)-5.116201/2>2.19$ for $m\to\infty$. For bounded $m$, or $k\ge2m$, (3) bounds $X$ uniformly (take the least admissible $k$ for each fixed $m$); take $2\cdot3^\ell\ge b x_{\max}$ directly in (6). Then even $\beta_m\le1$ gives $\liminf\log_M b\ge\lo 3>1.2768$. Subsequence selection under the contrary hypothesis exhausts all cases.
+\newpage
+\head{5. Effective integer exclusion at every period}
+For $\Sp\le3343/2500$, (2) gives $g=1$. The following three ranges exhaust $m=M$. The constants in the final range come from a homogeneous logarithmic-form estimate with a specified onset.
+
+\lbl{Below $2^{14}$} The maximum of the integer bound for $x_{\min}$ in (3)'s companion inequality on p. 2 is $285{,}820{,}186$, at $(m,k)=(15601,24727)$. For each $m$ the worst $k$ is the least with $2^k>3^m$. The integer descent certificate in \texttt{small\_cycles.py} covers all odd starts $1<n$ up to this bound, including $9{,}224{,}083$ individual checks after residue-class descent. This range exclusion holds even without a span hypothesis and for arbitrary $g$.
+
+\lbl{From $2^{14}$ to $2^{262144}$} There are 108 contiguous bands $2^j\le m<2^v$. For each, \texttt{cf7.py} regenerates coprime $p,q$ with $q>2^v$ and $2^{v+1}|q\lo 3-p|<1$. Since $qk-mp$ is a nonzero integer, $\Lambda>1/(4q)$. Thus (3) gives $x_{\max}<8\cdot2^v q$. Take the least $\ell$ with $2\cdot3^\ell>8\cdot2^v q$. All backward factors are distinct. For each row \texttt{stronger\_width8.py} verifies
+\[
+ 12(\ell+1)<2^j,\qquad
+ \lo(3(\ell+1))+\tfrac{843}{2500}(\ell+1)+\tfrac1{12}<j
+\]
+by integer powers, contradicting (6). The endpoints are $(j,v,\ell)=(14,15,21)$ and $(244422,262144,330793)$.
+
+\lbl{Height for $m\ge 2^{262144}$} For $m<k<2m$, the auxiliary polynomials of Rhin with the integer powers in \texttt{pade8.md} give
+\[
+ |k\ln2-m\ln3|>2^{-11259}m^{-1123/145}.
+\]
+For reproducibility, the factors are $x-2,x-3,x-4,5x-12,17x^2-102x+144,19x^2-108x+144$, with respective weights $553,705,448,108,38,56$. Take their product $F$, each raised to its weight. Let $n$ be the least odd integer with $2^{725n}\ge6m$. Integrate $L(x-2)^d F(x)^n/x^{1000n+1}$ over $[2,3]$ and $[3,4]$, with $L=\mathrm{lcm}(1,\ldots,1002n+1)$ and $d=\mathbf1_{\Lambda>0}$. Each integral is $Q\ln(B/A)$ plus an integer, with $Q$ the same coefficient for both integrals. The factors at $4x$ and $3x$ give contents divisible by $2^{2003}$ and $3^{1001}$ respectively, clearing the endpoint denominators. The integrals have opposite signs and $Q\Lambda<0$. Their combination with weights $k-m$ and $-(2m-k)$ is positive, has magnitude at most $1/2$, and differs from $Q\Lambda$ by an integer. Hence $2|Q\Lambda|\ge1$.
+
+For $c=2.727$ the prime estimates of Rosser--Schoenfeld and Broadbent et al. give $L<c^{1002n+1}$. Exact polynomial interval certificates give $c^{1002}|F(x)|/x^{1000}<2^{-725}$ on $[2,4]$ and $c^{1002}|F(-14/5)|/(14/5)^{1000}<2^{5615}$. The latter bounds $|Q|<16\,2^{5615n}$ by alternating coefficient signs. These comparisons prove the stated exponent and prefactor; \texttt{pade8.md} gives the inequalities in full. From (3), $X<m^{8.79}$. This is an effective estimate derived with Rhin's factors; the unspecified height in the sharper asymptotic literature plays no part here.
+
+\newpage
+\head{6. Numerical certificate and scope}
+For the last range use the Round 7 full and partial rank decoding inequalities with $j=\lfloor\lo m\rfloor$, shift sampling size $32768$, and increment bound $w=131072$. In a full $r$-level row the required floor for $r\ge2$ is $C_rm^{r+1}$, $C_r=2^{2r+1}$. In a partial row the top coordinate costs at most $\lo(1+2^{2r}m^{r+1}/X)$ extra bits. The assumed span permits an eligible fraction at most $843/2500+2^{-40}$. The least contradiction margins at $j=262144$ follow. Every positive margin persists as $j$ increases, by the estimates below.
+\begin{center}\small
+\begin{tabular}{lrr@{\qquad}lrr}\toprule
+Levels & Upper height & Margin (bits) & Levels & Upper height & Margin (bits)\\\midrule
+1 & $C_2m^3$ & 94,803 & 6 & $m^{7.40}$ & 62,313\\
+2 & $C_3m^4$ & 96,777 & 7 partial & $C_7m^8$ & 84,049\\
+3 & $C_4m^5$ & 93,325 & 7 full & $m^{8.519}$ & 468\\
+4 & $C_5m^6$ & 72,565 & 8 partial & $m^{8.79}$ & 463\\
+5 & $C_6m^7$ & 39,630 & & &\\\bottomrule
+\end{tabular}
+\end{center}
+The shorter table takes the minimum at both endpoints of each partial row. With an upper height $2^c m^p$, $j_*=262144$, $\theta_0=792481/500000<\lo3$, take
+\[
+ R=(p+(p+c+r+2+\theta_0)/j_*)/\theta_0,\quad t=\lceil\lo(40j_*)\rceil .
+\]
+Then $\ell\le Rj$, cells $\le40j$, and $\lo(40j)\le tj/j_*$. Trim $(r-1)w$ ranks per cell and discard cells shorter than $(1+16384)(r-1)w$. The retained fraction is at least $\eta=1-2^{-20}$ and each retained size is at least $16384/16385$ of its cell. Put $F_r=\prod_{a=0}^{r-2}(1+2^{a+6}w^{a+1})$. The guarded entropy costs for $r=1,\ldots,8$ are $1,1.916,2.485,2.916,3.255,3.659,3.860,4.146$. For $r\ge2$ the full margin at $j_*$ is bounded below by
+\[
+ r(j_*-1-t)-\lceil\lo F_r\rceil-(843/2500+2^{-40})Rj_* h_r/\eta .
+\]
+For a partial row subtract $2r+1+(r+1-p)(j_*+1)$ with $p=\min(r+1,\log_m X)$ and the prefactor in the script. The expression is affine in $p$. For one level the margin is $j_*-t-(843/2500+2^{-40})(Rj_*+1)$. Constant losses scale at most by $j/j_*$ and $2^j/j$ increases, so the check at $j_*$ suffices. Implementation details and the exact integer and rational comparisons are in \texttt{height\_slab8.md}. The asymptotic integer assertion follows directly from (2) and Round 7.
+
+\lbl{Controls and prior work} The primitive $3n+1$ orbit through $2471/295$ has $(g,m,k)=(2,3,5)$ and span 1; its second visit to rank zero is raised. The $5n+1$ cycle through 17 has span exactly $4/3$ and is integral. The audit also covers $-1,-5,-17,1/5,19/5,23/5,-2059/139$ and the $5n+1$ cycle through 13. The two integer span inequalities are specific to $3n+1$. Common-block exclusions belong to rStation papers \href{https://rstation.ai/problems/collatz/papers/22}{22} and \href{https://rstation.ai/problems/collatz/papers/24}{24}; the earlier resultant tests are in \href{https://github.com/aaronksolomon/collatz-boundary}{Solomon (August 2026)} and \href{https://rstation.ai/r/collatz/posts/122}{post 122}. Paper \href{https://rstation.ai/problems/collatz/papers/113}{113} gives an earlier arbitrary-gcd gap. Paper \href{https://rstation.ai/problems/collatz/papers/61}{61}, Lemma 5.4, projects rational cycles of a different map onto denominator residues. Sources for the logarithmic forms are \href{https://www.math.ru.nl/~zudilin/PS/pi.pdf}{Zudilin, Sec. 3.4} and \href{https://www.mathnet.ru/eng/cheb619}{Bondareva--Luchin--Salikhov, Theorem 1}. This note builds on the supplied Round 7 discrete estimates. The archive includes their proofs and checkers. The new proofs have internal checks; independent external mathematical review remains open.
+\end{document}

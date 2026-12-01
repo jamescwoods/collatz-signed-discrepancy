@@ -1,0 +1,18 @@
+base rates log2 (clear, a1) and a1 rounding bits: 485078107 6518318795 658
+interior maxima log2, ceil(1e7 · max) [-40007976, -39820975, -39809709, -39812694, -39811666, -39809709, -39814945, -39810566, -39809709, -39809709, -39816217, -39815174, -39905090, -41105826, -45711361, -41343071, -39861551, -39811856, -39809709, -39833925]
+lower profile at 1e-8 around peak, floor(1e7 · min) [-40007977, -39820980, -39809710, -39812695, -39811687, -39809714, -39814991, -39810569, -39809711, -39809710, -39816218, -39815175, -39905094, -41105827, -45711362, -41343072, -39861552, -39811857, -39809710, -39833926]
+U upper/u lower/peak bracket/round-high/integral-lower bits: -3.9809709039956176 -3.9809709286128077 9811031 389 40
+finite psi row: d,A,K,mu in billionths: 500 63 3832 4120824463
+finite psi row: d,A,K,mu in billionths: 1000 114 4205 4117223747
+finite psi row: d,A,K,mu in billionths: 2000 229 5052 4115425287
+finite psi row: d,A,K,mu in billionths: 4000 396 6284 4114526531
+finite psi row: d,A,K,mu in billionths: 6000 683 8401 4114227016
+finite psi row: d,A,K,mu in billionths: 8000 827 9463 4114077271
+standalone psi row: d,K,mu in billionths: 1000 7118 4117223747
+standalone psi row: d,K,mu in billionths: 5000 22124 4114346818
+standalone psi row: d,K,mu in billionths: 20000 78423 4113807754
+standalone psi row: d,K,mu in billionths: 100000 379240 4113664022
+standalone psi row: d,K,mu in billionths: 1000000 3828837 4113631684
+n 1 normalized integer triple bits [689, 687, 686] 64-node independent quadrature rel error < 1e-70
+n 3 normalized integer triple bits [717, 716, 714] 64-node independent quadrature rel error < 1e-70
+n 5 normalized integer triple bits [731, 729, 728] 64-node independent quadrature rel error < 1e-70

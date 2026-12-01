@@ -1,0 +1,7 @@
+p-s in [0,2], no feasible violating point
+p-s in [2,3], no feasible violating point
+p-s in [3,4], no feasible violating point
+p-s in [4,5], no feasible violating point
+3-way limiting crossover p,s and gamma (display only): 5.002328200893238 1.3814502274261824 1.1338173365
+q=3 ordered primitive positive rows / noncoprime / global curve checks: 2531 1560 20371
+two-fiber binary masks / trimmed cells checked: 512

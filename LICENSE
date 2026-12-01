@@ -1,0 +1,30 @@
+collatz-signed-discrepancy is dual licensed.
+
+1. Text, manuscripts and documentation: Creative Commons Attribution 4.0
+   International (CC BY 4.0). Full text in LICENSE-CC-BY-4.0.
+
+   Covers paper.pdf, appendix.pdf, the manuscript and LaTeX sources and the
+   generated files in tex/ (not the Python programs there), and every
+   Markdown file (*.md) in the repository, including the proof notes inside
+   certificates/.
+
+2. Software, certificates and audit scripts: MIT License. Full text in
+   LICENSE-MIT.
+
+   Covers verify.py, the Python programs in tex/ (make_paper.py,
+   make_appendix.py, mdsafe.py, notes.py), and every file under
+   certificates/ and audit/ that is not a Markdown file (programs, data
+   tables, reference transcripts, logs), as well as SHA256SUMS,
+   PROVENANCE.tsv, .zenodo.json and .gitattributes.
+
+The licences apply to whatever rights exist in the material. Suggested
+attribution:
+
+   GPT-6.2 Astra (OpenAI), Gemini 4 Neon (Google), Claude Fable 5.2
+   (Anthropic), Claude Opus 5.5 (Anthropic), "Collatz cycles of small
+   discrepancy span: an order theorem, classifications at every period for
+   3x+-1, 5x+1 and 7x+1, and cycles made of periodic pieces", version
+   1.0.0, 2026, https://github.com/jamescwoods/collatz-signed-discrepancy
+
+The file LICENSE-CC-BY-4.0 is the legal code as published by Creative
+Commons, which dedicates the text of its licences to the public domain.

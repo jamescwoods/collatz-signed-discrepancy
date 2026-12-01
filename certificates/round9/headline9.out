@@ -1,0 +1,15 @@
+beta 429/1000 gamma 0 integer True
+power 1 2 certified slack in millionths: 726962
+power 2 3 certified slack in millionths: 823367
+power 3 4 certified slack in millionths: 554450
+power 4 17/4 certified slack in millionths: 297153
+power 17/4 5 certified slack in millionths: 144466
+power 5 5116201/1000000 certified slack in millionths: 484
+beta 1/3 gamma 2719/2000 integer False
+power 1 2 certified slack in millionths: 465129
+power 2 3 certified slack in millionths: 375478
+power 3 4 certified slack in millionths: 195835
+power 4 17/4 certified slack in millionths: 177995
+power 17/4 5 certified slack in millionths: 273
+power 5 5116201/1000000 certified slack in millionths: 87205
+conditional on limiting height exponent at most 3: beta > 0.5833

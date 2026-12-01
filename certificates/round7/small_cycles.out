@@ -1,0 +1,3 @@
+M < 16384: min <= 285820186, maximum certificate row (M,K)=(15601, 24727)
+live parity residues of 32768 = 2115; direct odd starts = 9224083; failures = 0
+common-block cutoff gives all-M exclusion for at most 59 intervals

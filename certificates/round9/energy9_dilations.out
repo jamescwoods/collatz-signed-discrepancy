@@ -1,0 +1,10 @@
+1 2 stages 1 width bits 16 spectral bound < 2.01
+2 4 stages 6 width bits 26 spectral bound < 4.01
+3 6 stages 10 width bits 42 spectral bound < 6.01
+4 8 stages 17 width bits 75 spectral bound < 8.01
+5 10 stages 27 width bits 129 spectral bound < 10.01
+6 12 stages 24 width bits 124 spectral bound < 12.01
+7 16 stages 41 width bits 223 spectral bound < 16.01
+8 16 stages 53 width bits 316 spectral bound < 16.01
+ideal order seven: cost <14.01; stages 39 width bits 266
+24 signed-mass telescope checks passed (including the zero-positive-mass case).

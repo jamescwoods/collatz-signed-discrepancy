@@ -1,0 +1,12 @@
+q = 3 {'checked': 11460, 'order': 7478, 'order level two': 5338, 'order noncoprime': 2822}
+q = 5 {'checked': 11460, 'order': 7478, 'order level two': 5338, 'order noncoprime': 2822}
+control 3 (1,) x0 -1 g 1 order 1 span 0
+control 3 (1, 2) x0 -5 g 1 order 1 span 1/2
+control 3 (1, 1, 1, 2, 1, 1, 4) x0 -17 g 1 order 1 span 17/7
+control 3 (1, 1, 3) x0 19/5 g 1 order 1 span 4/3
+control 3 (1, 2, 2) x0 23/5 g 1 order 1 span 2/3
+control 3 (3, 1) x0 11/7 g 2 order 2 span 1
+control 3 (2, 2, 2, 1, 2, 1) x0 2471/295 g 2 order 2 span 1
+control 5 (1, 3, 3) x0 17 g 1 order 1 span 4/3
+control 5 (1, 1, 5) x0 13 g 1 order 1 span 8/3
+corrected finite width rows 108

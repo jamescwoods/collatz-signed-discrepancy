@@ -1,0 +1,2 @@
+500 exact Lucas checks, 53 expanded odd-n triples; both rational parts odd exactly at n+1 a power of 2.
+F(8X)/128 mod 2 = 1+X. Guaranteed symmetric cancellation d_n = 2 outside odd Mersenne indices, 1 otherwise.

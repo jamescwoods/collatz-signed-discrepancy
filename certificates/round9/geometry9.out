@@ -1,0 +1,10 @@
+checking BLS-P = 5116201/1000000 beta = 42771/100000 full-period gamma = 2647/2000 local gamma = 2853/2000
+p in 1..2 : integer, rational, local infeasible
+p in 2..3 : integer, rational, local infeasible
+p in 3..4 : integer, rational, local infeasible
+p in 4..5 : integer, rational, local infeasible
+p in 5..5116201/1000000 : integer, rational, local infeasible
+exact nonzero short temporal returns: 35034
+directed interval geometric-error comparisons on Lipschitz perturbed models: 10512
+pure-sum energy and cardinality checks on perturbed exponentials: 8
+true positive rationals: stencil, temporal bound, historical-mask checks: 10416 32124 128496

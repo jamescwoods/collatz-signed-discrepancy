@@ -1,0 +1,17 @@
+Arb enclosure: radius 2^-67110185, floor(2^B theta) has 67109889 bits, 92 s
+sha256 of Arb floor(2^B log2 3): 5b34369efdda5df4a3f350066be8c78f18cb715d2a7dbd0055e0f7e324520044
+MPFR value identical to Arb value on all 67109889 bits: True
+262144 393216 393509 497930 48008 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 229654 maxq 698813 undo 0 single 50 | 0 s
+393216 589824 590120 746802 72064 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 344826 maxq 698813 undo 0 single 49 | 0 s
+589824 884736 885031 1120108 108151 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: False | steps 517281 maxq 1138268 undo 0 single 53 | 0 s
+884736 1327104 1327399 1680068 162279 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 775606 maxq 1138268 undo 0 single 58 | 1 s
+1327104 1990656 1990950 2520006 243473 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 1163258 maxq 1138268 undo 0 single 59 | 1 s
+1990656 2985984 2986278 3779915 365264 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 1744951 maxq 1138268 undo 0 single 63 | 1 s
+2985984 4478976 4479269 5669778 547950 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 2616486 maxq 1157925 undo 0 single 54 | 2 s
+4478976 6718464 6718758 8504573 821980 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 3924508 maxq 11043979 undo 0 single 52 | 3 s
+6718464 10077696 10077989 12756765 1233024 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 5886799 maxq 11043979 undo 0 single 51 | 6 s
+10077696 15116544 15116840 19135056 1849591 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 8828924 maxq 11043979 undo 0 single 41 | 9 s
+15116544 22674816 22675097 28702479 2774446 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 13244468 maxq 11043979 undo 0 single 55 | 14 s
+22674816 33554432 33554722 42474150 4410900 | matches recorded row: True | their bits(q) is a convergent size: True | Legendre: True | steps 19599666 maxq 14465967 undo 0 single 56 | 22 s
+top matrix valid on both endpoints: True ; partial quotients found 19599666, largest 14465967, last denominator bits 33554764
+contiguous slabs 262144 -> 33554432 total 152 s

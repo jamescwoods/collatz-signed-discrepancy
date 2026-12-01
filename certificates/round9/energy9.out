@@ -1,0 +1,4 @@
+levels 3 vertex products 6 entropy < 2447732673/1000000000
+levels 4 vertex products 36 entropy < 2897193131/1000000000
+levels 5 vertex products 432 entropy < 3369023441/1000000000
+single-time fallback exponent bounds (beta, denominator): 42685647/100000000 127683487/100000000

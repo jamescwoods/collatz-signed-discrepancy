@@ -1,0 +1,5 @@
+reduced m<16384 minimum cap and record exponents (212968215, 16266, 25781)
+individual candidate rows, exceptional width cells, (max ell,m,k) 107 0 (24, 873350, 1384227)
+individual 0.32 / 0.314 budget min millionths and affected m (790968, 111202) (652968, 111202)
+medium bands, end log2(m), min 0.32 / 0.314 millionths and bands 102 262144 (1345290, 20) (1255290, 20)
+long absolute-CF bands, end log2(m), minimum width information margin bits 12 33554432 43029

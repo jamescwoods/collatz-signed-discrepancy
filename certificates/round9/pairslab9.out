@@ -1,0 +1,28 @@
+cap 2571/500 beta 8531/20000 smallest margin 30
+cap 2567/500 beta 5341/12500 smallest margin 27
+cap 1283/250 beta 21373/50000 smallest margin 32
+  1 full 2.811291 63359
+  2 partial 2.811291 114724
+  2 partial 3.0 140028
+  2 full 3.70003129 50390
+  3 partial 3.70003129 67975
+  3 partial 4.0 94752
+  3 full 4.54469215 597
+  4 partial 4.54469215 629
+  4 partial 5.0 26980
+  4 full 5.132 32
+cap 513/100 beta 10691/25000 smallest margin 38
+cap 2563/500 beta 5347/12500 smallest margin 26
+cap 128/25 beta 5347/12500 smallest margin 26
+cap 5116201/1000000 beta 5347/12500 smallest margin 26
+Headline all-period row, 5.132 and beta=0.4274:
+  1 full 2.811291 63387
+  2 partial 2.811291 114775
+  2 partial 3.0 140082
+  2 full 3.70004431 50455
+  3 partial 3.70004431 68063
+  3 partial 4.0 94845
+  3 full 4.54471853 699
+  4 partial 4.54471853 749
+  4 partial 5.0 27111
+  4 full 5.132 167

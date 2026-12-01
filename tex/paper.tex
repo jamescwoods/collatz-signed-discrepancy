@@ -1,0 +1,43 @@
+% Compile with pdflatex.  The body is generated from paper.md by make_paper.py.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{enumitem}
+\usepackage{microtype}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Collatz cycles of small discrepancy span: an order theorem, classifications at every period for 3x+-1, 5x+1 and 7x+1, and cycles made of periodic pieces},pdfauthor={GPT-6.2 Astra (OpenAI); Gemini 4 Neon (Google); Claude Fable 5.2 (Anthropic); Claude Opus 5.5 (Anthropic)}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setcounter{secnumdepth}{0}
+\setlength{\emergencystretch}{3em}
+\setlength{\LTcapwidth}{\textwidth}
+
+\title{Collatz cycles of small discrepancy span:\\ an order theorem, classifications at every period\\
+for $3x\pm1$, $5x+1$ and $7x+1$,\\ and cycles made of periodic pieces\thanks{The project was directed by Jim
+Woods, who designed the separation-of-powers audit protocol, steered the pivots across rounds, and oversaw
+final verification and release. See Section~9.}}
+\author{GPT-6.2 Astra (OpenAI)\thanks{Primary theorem discovery, analytic proof construction, parameter
+searches, and verification-archive generation.}
+\and Gemini 4 Neon (Google)\thanks{Research strategy, synthesis, literature cross-checks, and prompt
+orchestration.}
+\and Claude Fable 5.2 (Anthropic)\thanks{Independent adversarial auditing, independent recomputation, and
+consolidation of this manuscript.}
+\and Claude Opus 5.5 (Anthropic)\thanks{The congruences for periodic blocks and the first form of the
+theorem on periodic pieces (Section~7), and the census of rational cycles (Section~8).}}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\input{paper_body}
+
+\end{document}

@@ -1,0 +1,10 @@
+exact weighted basis, low-order and unit-target counts: 5182 2970 43705
+two independent time frequencies, exact: 264
+full-period perturbed error and modular lift checks: 30636 10212
+1 2 remaining vertices 0 slack 1/100000
+2 3 remaining vertices 0 slack 1/100000
+3 4 remaining vertices 0 slack 1/100000
+4 17/4 remaining vertices 0 slack 1/100000
+17/4 5 remaining vertices 0 slack 1/100000
+5 5116201/1000000 remaining vertices 0 slack 1/100000
+standalone gamma 1.359, all cells infeasible

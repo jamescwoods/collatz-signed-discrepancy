@@ -1,0 +1,9 @@
+v_2(content F(8x)) = 7
+v_3(content F(3x)) = 2
+v_5(content F(5x)) = 4
+v_7(content F(7x)) = 4
+Cauchy growth base, R=25: 73122192/9025 < 8103
+checked lower integrand bound 397/100000 on 153/4 to 1913/50
+factorwise interval verification of maximum below 159/40000 : 482 leaves
+Unconditional for m>=2^262144 and arbitrary integer k:
+|k ln(2) - m ln(3)| > 2^-63 m^(-1876/453); X < m^(5142/1000).

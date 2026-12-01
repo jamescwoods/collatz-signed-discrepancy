@@ -1,0 +1,10 @@
+1.3235 True
+1.33 True
+1.334 True
+1.335 True
+1.336 True
+1.337 False
+1.338 False
+1.34 False
+exact independent-frequency Vandermonde checks 280
+mixed-cubic directional / adversarial finite mask checks: (10350, 20)

@@ -1,0 +1,5 @@
+divisibility at prime 2: [1, 0, 2, 2, 3, 4] gives 2003 >= 2000
+divisibility at prime 3: [0, 1, 0, 1, 2, 2] gives 1001 >= 1000
+interval subdivision depth -> number of certified leaves: [(3, 2), (5, 6), (6, 13), (7, 16), (8, 25), (9, 28), (10, 35), (11, 48), (12, 62), (13, 54), (14, 44)]
+h=725, j=5615, j/h=1123/145, prefactor bits=11259
+For M >= 2^262144, |K log 2 - M log 3| > 2^(-11259) M^(-1123/145).

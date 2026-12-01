@@ -1,0 +1,12 @@
+control 3 1 M,K 1 2 span 0 b 1 minimum-height start 1 raised levels (0,)
+control 3 -1 M,K 1 1 span 0 b 1 minimum-height start -1 raised levels (0,)
+control 3 -5 M,K 2 3 span 1/2 b 1 minimum-height start -7 raised levels (0, 0)
+control 3 -17 M,K 7 11 span 17/7 b 1 minimum-height start -91 raised levels (0, 1, 1, 2, 0, 0, 1)
+control 3 19/5 M,K 3 5 span 4/3 b 5 minimum-height start 49/5 raised levels (0, 1, 0)
+control 3 23/5 M,K 3 5 span 2/3 b 5 minimum-height start 37/5 raised levels (0, 0, 0)
+control 3 3293/1201 M,K 7 13 span 9/7 b 1201 minimum-height start 3293/1201 raised levels (0, 1, 1, 0, 0, 0, 0)
+control 5 17 M,K 3 7 span 4/3 b 1 minimum-height start 43 raised levels (0, 1, 0)
+control 5 13 M,K 3 7 span 8/3 b 1 minimum-height start 83 raised levels (0, 1, 2)
+q 3 {'actual time/cell/level variance tests': 49148, 'differences': 3211517, 'rows': 34947, 'small-denominator rows': 156, 'states': 490633, 'strict forced signs': 22, 'whole-mask level tests': 447362}
+q 5 {'actual time/cell/level variance tests': 4439, 'differences': 5574996, 'rows': 61187, 'small-denominator rows': 33, 'states': 855330, 'strict forced signs': 10, 'whole-mask level tests': 781607}
+Every root interval uses directed integer powers at 96 binary fractional bits; failures 0.

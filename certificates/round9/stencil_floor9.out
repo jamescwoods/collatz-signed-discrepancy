@@ -1,0 +1,6 @@
+degree 2 nonzero leading raw moments {(1, 1): 1}
+degree 3 nonzero leading raw moments {(1, 2): -2, (2, 1): 2}
+n,D,X 3 6 5 paired stencils tested 2056
+n,D,X 4 6 6 paired stencils tested 7253
+n,D,X 5 6 7 paired stencils tested 7728
+n,D,X 6 8 10 paired stencils tested 633915

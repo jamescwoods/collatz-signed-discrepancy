@@ -1,0 +1,13 @@
+Gibbs caps (r, signed terms, t, certified H ceiling)
+1 1 1/2 1
+2 3 87169/100000 905639063/500000000
+3 7 18653/20000 2447753933/1000000000
+4 13 12029/12500 2897193197/1000000000
+5 25 4901/5000 842255861/250000000
+integer beta / denominator gamma bounds, evaluated with upper entropy/lower log_2(3)
+1->2 height 2.8112781260 beta 0.5637871565 gamma 1.9436093762
+2->3 height 3.7027919102 beta 0.4726444239 gamma 1.5475199375
+3->4 height 4.5508387807 beta 0.4268556545 gamma 1.2768150182
+top height 5.116201 beta 0.4277144550 gamma 1.4486183667
+rounded certified targets: beta = 8537/20000 gamma = 798/625
+independent cyclic Gibbs second-moment controls (every mask of length 6): 64

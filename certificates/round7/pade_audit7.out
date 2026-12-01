@@ -1,0 +1,5 @@
+stationary box 605/256 1211/512 normalized error cap < 62181/62500
+stationary box 1879/512 3759/1024 normalized error cap < 999063/1000000
+improved envelope upper 998029/1000000
+improved envelope upper 124421/125000
+term-by-term rational primitive checks 2565

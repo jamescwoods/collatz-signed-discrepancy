@@ -1,0 +1,14 @@
+classical reduced m<2^14: x_min cap 285820186 direct odd starts 9224083 all descend, excluding trivial 1
+individual rows at beta<=.44: 558 1 (26, 190537, 301994)
+banked directed CF fraction/height witnesses support span 1.440 through log2(m)= 33554432
+small binary determinant candidates, cell survivors, rank-zero starts, largest surviving m 307 14 22235 97879
+cycles (m,k,odd minimum) with span<=2 for m<2^128 [(2, 5, 1), (3, 7, 17)]
+arbitrary-gcd bounded-mean tiny search minimum cap, period cap, maximum-state cap 2738 21916 480311056
+tiny reduced m<128 actual cycles (min, period, span, positive excess fraction, unweighted excess) [(1, 2, Fraction(3, 2), Fraction(1, 2), Fraction(1, 2)), (13, 3, Fraction(8, 3), Fraction(2, 3), Fraction(4, 3)), (17, 3, Fraction(4, 3), Fraction(1, 3), Fraction(1, 3))]
+sparse/mean factor individual reduced denominators 262016
+small positive cycles returned: 2 binary (1,17); 3 in bounded-mean replay (1,13,17)
+q5 last endpoint log2 m 4194304 minimum long-join bits 13424
+q3 small/medium CF block heights independently regenerated
+CF bands through 2^262144, wide binary bands, minimum guarded bits binary & sparse 276 252 5 7
+classical_long all long CF bands regenerated 33554432
+five_long all long CF bands regenerated 4194304

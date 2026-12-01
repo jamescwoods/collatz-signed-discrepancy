@@ -1,0 +1,22 @@
+finite psi upper intercepts, natural logs, from 16000000 through 134217728
+delta=1/6200 A -644 upper-envelope max at 17991383
+delta=1/6300 A -598 upper-envelope max at 17991383
+delta=1/6400 A -553 upper-envelope max at 17991383
+delta=1/6500 A -510 upper-envelope max at 17991383
+delta=1/6600 A -468 upper-envelope max at 17991383
+delta=1/6700 A -427 upper-envelope max at 17991383
+delta=1/6800 A -388 upper-envelope max at 17991383
+delta=1/6900 A -350 upper-envelope max at 17991383
+delta=1/7000 A -312 upper-envelope max at 17991383
+delta=1/7100 A -276 upper-envelope max at 17991383
+delta=1/7200 A -241 upper-envelope max at 17991383
+delta=1/7300 A -207 upper-envelope max at 17991383
+delta=1/7400 A -173 upper-envelope max at 17991383
+delta=1/7500 A -119 upper-envelope max at 30909673
+delta=1/7600 A -64 upper-envelope max at 30909673
+delta=1/7700 A -12 upper-envelope max at 30909673
+delta=1/7800 A 40 upper-envelope max at 30909673
+delta=1/7900 A 90 upper-envelope max at 30909673
+delta=1/8000 A 139 upper-envelope max at 30909673
+delta=1/8100 A 187 upper-envelope max at 30909673
+These bounds cover all x>=16000000 by Cor. 2.1 of Broadbent et al. and (3.36) of Rosser-Schoenfeld.

@@ -1,0 +1,14 @@
+levels,mode,partial lower power,upper power,log2 prefactor,margin in bits
+1 0 3 5 False 94803
+2 0 4 7 False 96777
+3 0 5 9 False 93325
+4 0 6 11 False 72565
+5 0 7 13 False 39630
+6 0 37/5 0 False 62313
+7 37/5 37/5 15 True 84049
+7 8 8 15 True 112170
+7 0 8519/1000 0 False 468
+8 8519/1000 8519/1000 0 True 463
+8 879/100 879/100 0 True 8842
+Worst lower bound on tail entropy gap: 463 bits
+108 continued-fraction width checks passed.

@@ -1,0 +1,9 @@
+# Separation on consecutive temporal ranks of an exceptional mesh
+
+Let θ=log₂3, m≥2, gcd(k,m)=1 and |k/m−θ|≤m⁻². Set f_i=2^(−i/m) for 0≤i<m and r_t=(i+tk) mod m. Let 0≤h<m satisfy (16h+2)3^h<m². In every window r_0,...,r_h and for every start i the m⁻²-energy is exactly 2(h+1)²−(h+1). Equivalently, distinct unordered pairs with repetition have sums more than m⁻² apart. This holds pointwise at convergent meshes. It bounds the temporal diameter of a near-collision, leaving collisions among distant ranks unrestricted.
+
+**Proof.** Put ε=(k/m)ln2−ln3. We have |ε|≤1/m². With a_t=2^floor((i+tk)/m)/3^t the exact identity is f_(r_t)=f_i a_t exp(−t ε). Since k>0, all 3^h a_t are integers. Their 3-adic valuations equal h−t. Any difference between distinct unordered pair sums has coefficients in {−2,−1,0,1,2}. After collecting repeated indices, the summand with smallest 3-adic valuation is unique and its coefficient is a unit at 3. Thus the difference of integer sums is nonzero and has absolute magnitude at least 1. The f_i a_t model therefore separates by at least f_i 3⁻ʰ≥(1/2)3⁻ʰ.
+
+Since h|ε|≤1, each ordinate satisfies |f_i a_t−f_(r_t)|≤exp(h|ε|)−1≤2h|ε| by convexity on [0,1] and e−1<2. Four ordinates cost at most 8h/m². The stated hypothesis makes (1/2)3⁻ʰ−8h/m²>m⁻². Counting the permutations gives the exact energy. The local test checks every starting rank and all unordered pair sums in the selected windows, including both orientations of near-neutral approximants. This theorem also holds with minus k in the rank progression by reversing the entire window.
+
+At m=15,601, k=24,727, h=12 every one of the 15,601 windows passes. The nonpermutation witness with indices (6071,14084,7707,11937) has shortest containing circular temporal arc of length 7537. The verifier checks both this diameter and the m⁻² near-equality directly.

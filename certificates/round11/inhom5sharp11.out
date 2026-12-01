@@ -1,0 +1,8 @@
+15 profile maxima, upper heights in billionth bits [-1973159199, -1957372466, -1957372492, -1957512615, -1957414346, -1957372485, -1973830278, -1961153306, -1957368919, -1957372499, -1957769722, -1957641040, -1957372487, -1959705538, -1957372468]
+denominator 8000 loss 21414 exponent upper in 1e-8 1455901363
+denominator 100000 loss 1146144 exponent upper in 1e-8 1455399790
+denominator 1000000 loss 11638403 exponent upper in 1e-8 1455360550
+denominator None loss 4101 exponent upper in 1e-8 2109344039
+n 1 all 16 signature/residue choices passed exact Fraction and Sturm tests; 48 quadratures relative error <1e-50
+n 3 all 16 signature/residue choices passed exact Fraction and Sturm tests
+n 5 all 16 signature/residue choices passed exact Fraction and Sturm tests

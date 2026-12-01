@@ -1,0 +1,7 @@
+block grid, length, activity exponent, pressure upper millionths, seam upper millionths 2048 128 5/2 100970 290528
+initial mesh, excess, per-site bound in millionths, available 64 41/500 309173 8/25
+initial mesh, excess, per-site bound in millionths, available 16384 41/500 305982 1543/5000
+initial mesh, excess, per-site bound in millionths, available 64 83/1000 311712 8/25
+initial mesh, excess, per-site bound in millionths, available 16384 83/1000 308482 1543/5000
+legal binary law: upper mean and lower entropy rate in millionths 83947 310070
+direct finite pressure seams and rational words 114 2232

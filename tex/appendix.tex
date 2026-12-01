@@ -1,0 +1,107 @@
+% Proof appendix: compile with xelatex (the proof notes contain Unicode mathematics in running text).
+\documentclass[10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{DejaVu Serif}[Scale=0.92]
+\setsansfont{DejaVu Sans}[Scale=0.92]
+\setmonofont{DejaVu Sans Mono}[Scale=0.84]
+\setmathfont{Latin Modern Math}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{newunicodechar}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\usepackage{enumitem}
+\usepackage{fvextra}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Proof appendix: Collatz cycles of small discrepancy span},pdfauthor={GPT-6.2 Astra (OpenAI); Gemini 4 Neon (Google); Claude Fable 5.2 (Anthropic); Claude Opus 5.5 (Anthropic)}}
+% Formulas written in running text have no spaces; allow a line break after =, / and the minus sign,
+% and between a closing and an opening parenthesis, at a penalty, so that they do not leave the page.
+\XeTeXinterchartokenstate=1
+\newXeTeXintercharclass\brkafter
+\newXeTeXintercharclass\brkclose
+\newXeTeXintercharclass\brkopen
+\XeTeXcharclass`\= \brkafter
+\XeTeXcharclass`\/ \brkafter
+\XeTeXcharclass"2212 \brkafter
+\XeTeXcharclass"2264 \brkafter
+\XeTeXcharclass"2265 \brkafter
+\XeTeXcharclass`\) \brkclose
+\XeTeXcharclass`\( \brkopen
+\XeTeXinterchartoks \brkafter 0 = {\penalty600\relax}
+\XeTeXinterchartoks \brkafter \brkopen = {\penalty600\relax}
+\XeTeXinterchartoks \brkclose \brkopen = {\penalty600\relax}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setlength{\emergencystretch}{4em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\renewcommand{\thesection}{\arabic{section}}
+\newcommand{\notesection}[4]{\section{#1}\noindent{\small File: \texttt{#2}.\quad Role: #3.\quad
+Used for: #4.}\par\medskip}
+\newcommand{\auditnote}[1]{\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small
+\textbf{Remark of the audit.} #1}}\par\medskip}
+\makeatletter
+\renewcommand{\@seccntformat}[1]{\ifnum\pdfstrcmp{#1}{section}=0 Note \csname the#1\endcsname.\quad\else\csname the#1\endcsname\quad\fi}
+\makeatother
+
+\title{Proof appendix\\[4pt] \large Collatz cycles of small discrepancy span: an order theorem,\\
+classifications at every period for $3x\pm1$, $5x+1$ and $7x+1$,\\ and cycles made of periodic pieces}
+\author{GPT-6.2 Astra (OpenAI) \and Gemini 4 Neon (Google) \and Claude Fable 5.2 (Anthropic) \and Claude Opus 5.5 (Anthropic)}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\noindent This appendix reproduces the proof notes behind the paper, numbered as the paper cites them. Each
+note is a file of the repository, generated in Rounds~7 to~16 of the relay described in Section~9 of the
+paper and audited there. They are the proofs behind Sections~2 to~6 of the paper. Sections~7 and~8 of the
+paper, which come from a later round, have no note here: their proofs are complete in the paper, and their
+programs are in \texttt{certificates/round19/} and \texttt{audit/round19/}. The text is the audited text, converted to \LaTeX{} without rewording, and the
+files are byte-identical to the audited ones (\texttt{PROVENANCE.tsv}). The notes are in the order of the
+rounds, because the later notes rely on the lemmas of the earlier ones and improve their constants.
+
+\medskip\noindent\textbf{Roles.} Every note has one of three roles, shown under its heading and in the table
+below.
+\begin{itemize}[nosep]
+\item[C] The note belongs to the arguments on cycles. Its lemmas are used, directly or through later notes.
+Where it states a width or a constant that a later round improved, the table says ``earlier''; the
+statements of the paper are the final ones.
+\item[L] The note derives a lower bound for $|k\ln2-m\ln q|$ in the round concerned. The paper does not use
+these derivations: it imports the three bounds (1) of its Section~1.3 from the companion paper, and each
+bound that a note of role~C takes from a note of role~L is implied by (1) on the range where it is used
+(\texttt{audit/imports.py}). These notes are kept because the notes of role~C refer to them and because
+their programs are part of the audited archives.
+\item[E] The note contains conditional or exploratory estimates. No statement of the paper depends on it.
+\end{itemize}
+
+\medskip\noindent\textbf{Remarks of the audit.} A framed remark under the heading of a note records a point
+that the independent audit raised about that note, or says which of its statements the paper uses.
+\texttt{AUDIT.md} has the complete list.
+
+\medskip\noindent\textbf{Conventions.} The notes keep the notation of their rounds. The multiplier is $q$ or
+is named in words (``multiplier five''); the map $3x+1$ is also written $3n+1$ and called ``classical'' or
+``Syracuse''; the excess $e$ is also called a mark, a lift or a raised rank; ``banked'' means proved in an
+earlier round. Until Round~8 the notes assume $\gcd(K,M)=1$ and write $M$ for the period; from the order
+theorem (Note~16) on they write $m$ for the reduced period. A reference to another round is a reference to
+the notes of that round reproduced here; references to ``the paper'' in Rounds~7 to~11 mean the summary of
+that round, which is not reproduced. Programs and data files are named by their paths inside
+\texttt{certificates/}. Statements in the notes about what is or is not known in the literature date from
+the time of writing; Section~1.4 of the paper is the current comparison. Section~9 of the paper describes
+what the independent audit checked.
+
+\begin{center}\small
+\input{notes_index}
+\end{center}
+
+\tableofcontents
+
+\input{appendix_body}
+
+\end{document}

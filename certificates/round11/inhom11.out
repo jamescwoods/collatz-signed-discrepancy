@@ -1,0 +1,15 @@
+base rates log2 (clear, a1) and a1 rounding bits: 485078107 6518318795 658
+interior maxima log2, ceil(1e7 · max) [-40007976, -39820975, -39809709, -39812694, -39811666, -39809709, -39814945, -39810566, -39809709, -39809709, -39816217, -39815174, -39905090, -41105826, -45711361, -41343071, -39861551, -39811856, -39809709, -39833925]
+lower profile at 1e-8 around peak, floor(1e7 · min) [-40007977, -39820980, -39809710, -39812695, -39811687, -39809714, -39814991, -39810569, -39809711, -39809710, -39816218, -39815175, -39905094, -41105827, -45711362, -41343072, -39861552, -39811857, -39809710, -39833926]
+U upper/u lower/peak bracket/round-high/integral-lower bits: -3.9809709039956176 -3.9809709286128077 9811031 389 40
+second integral lo bits billionths, lower loss, common lower loss -3980970926 40 40
+same signs False n 1 Sturm, exact integral and quadrature PASS
+same signs False n 3 Sturm, exact integral and quadrature PASS
+same signs False n 5 Sturm, exact integral and quadrature PASS
+same signs True n 1 Sturm, exact integral and quadrature PASS
+same signs True n 3 Sturm, exact integral and quadrature PASS
+same signs True n 5 Sturm, exact integral and quadrature PASS
+all k1,k2,k0 with H=max(|k1|,|k2|)>=1: d,K, upper mu billionths 8000 9478 4114077271
+all k1,k2,k0 with H=max(|k1|,|k2|)>=1: d,K, upper mu billionths 20000 78438 4113807754
+all k1,k2,k0 with H=max(|k1|,|k2|)>=1: d,K, upper mu billionths 100000 379256 4113664022
+all k1,k2,k0 with H=max(|k1|,|k2|)>=1: d,K, upper mu billionths 1000000 3828852 4113631684

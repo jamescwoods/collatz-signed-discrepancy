@@ -1,0 +1,27 @@
+Phrases set in italics in the appendix: those written between single asterisks in the notes.
+Every other asterisk and every underscore outside mathematics and code is printed literally.
+
+round7/variance7.md: before
+round7/g2_bound7.md: unconditioned
+round7/controls7.md: Linear independence of logarithms of algebraic numbers
+round7/pade7.md: Mathematics of Computation
+round8/lift_entropy8.md: Proof.
+round8/den8.md: reference; model
+round8/denheight8.md: time shift by A
+round8/pade8.md: An essay on irrationality measures of logarithms
+round9/pairslab9.md: finite
+round9/entropy9.md: Gibbs upper bounds
+round9/geometry9.md: time; every
+round9/auxrank9.md: before; each; rank; time
+round9/energy9_basis.md: any
+round9/prime9.md: Sharper bounds for the Chebyshev function $\theta(x)$
+round10/den10.md: maximum over all sampled E
+round10/energy_lit.md: each; Three-dimensional exponential sums with monomials; The density of rational points near hypersurfaces; fixed; Control and its applications in additive combinatorics
+round10/hybrid10.md: quadruple; given opposing center; feasible rank quadruples; all; all
+round11/fivecycle11.md: upper bounds
+round11/potential11.md: exact; lower; forward; single-time entropy ceiling
+round11/inhomfive11.md: Chebyshevskii Sbornik
+round15/signed/proof.md: shortcut
+round15/sevencycles/proof.md: each
+round15/sevencycles/sparse7.md: exponent multiplier
+round16/cycles/proof.md: discarding

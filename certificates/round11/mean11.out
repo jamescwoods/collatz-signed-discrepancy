@@ -1,0 +1,13 @@
+intermediate 558 slopes H>0.32 N+1; minimum guarded bits, row, N: 9/40 190537 28
+intermediate 102 CF bands H>0.32 N+1; minimum guarded bits, row, N: 269/200 20 32
+hbar<=3, intermediate 558 slopes H>0.314 N+1; guarded bits, row, N: 17/200 47468 22
+hbar<=3, intermediate 102 CF bands H>0.314 N+1; guarded bits, row, N: 251/200 20 32
+j>=262144: H>0.3086 N+1; guarded bit surplus at bridge 179263/1000
+sharper tail H>0.3088 N+1; surplus at bridge 9501/1000
+H 64 A, L: 41/500 3/25 ; intercept and slope margin per step, millionths 5775 10700
+H 16384 A, L: 41/500 3/25 ; intercept and slope margin per step, millionths 2621 8587
+H 64 A, L: 83/1000 123/1000 ; intercept and slope margin per step, millionths 3247 3117
+H 16384 A, L: 83/1000 123/1000 ; intercept and slope margin per step, millionths 121 1086
+H 64 A, L: 831/10000 617/5000 ; intercept and slope margin per step, millionths 2994 2106
+H 16384 A, L: 831/10000 617/5000 ; intercept and slope margin per step, millionths 71 286
+independent endpoint quotient and history checks: 84

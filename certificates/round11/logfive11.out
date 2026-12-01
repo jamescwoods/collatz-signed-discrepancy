@@ -1,0 +1,20 @@
+pole 100 stationary maxima upper log2×100 (up) [-19697, -19532, -19534, -19683, -19602, -19638]
+h, j (directed) 63643/1250 1870889/2500 mu upper 18373/1250 prefactor bits 3728
+pole 1000 stationary maxima upper log2×100 (up) [-197565, -195827, -195633, -196444, -195682, -196022]
+h, j (directed) 5132767/10000 3744401/500 mu upper 72951/5000 prefactor bits 16791
+pole 100 orientation -1 n=1 quadrature relative-error decades [-74, -75, -74]
+pole 100 orientation 1 n=1 quadrature relative-error decades [-74, -74, -74]
+pole 100 n 1 both orientation primitive triples certified, coefficient bits 749
+pole 100 n 3 both orientation primitive triples certified, coefficient bits 2252
+pole 100 n 5 both orientation primitive triples certified, coefficient bits 3752
+pole 1000 orientation -1 n=1 quadrature relative-error decades [-48, -65, -58]
+pole 1000 orientation 1 n=1 quadrature relative-error decades [-48, -65, -58]
+pole 1000 n 1 both orientation primitive triples certified, coefficient bits 7505
+pole 1000 n 3 both orientation primitive triples certified, coefficient bits 22487
+pole 1000 n 5 both orientation primitive triples certified, coefficient bits 37459
+CF corollary with fivecycle11.cf_check: all-m |Lambda| > (1/5) m^-14.655
+30-cell elementary Chebyshev comparison; psi(x)<=1.1056x (finite sieve) or 1.1056x+2200 without a sieve.
+pole 100 stationary maxima upper log2×100 (up) [-19697, -19532, -19534, -19683, -19602, -19638]
+h, j (directed) 358239/10000 3817231/5000 mu upper 213111/10000 prefactor bits 1319
+pole 1000 stationary maxima upper log2×100 (up) [-197565, -195827, -195633, -196444, -195682, -196022]
+h, j (directed) 451611/1250 764079/100 mu upper 13218/625 prefactor bits 8192

@@ -1,0 +1,13 @@
+limiting G Sturm [1, -1, 1, -1] [1, 1, -1, -1] dyadic max brackets x 10^9: [(10634793384, 10634793386), (38920810170, 38920810172)]
+n=1 Sturm [1, -1, 1] [1, 1, 1] dyadic max brackets x 10^9: [(10692226119, 10692226121), (38974533113, 38974533115)]
+n=3 Sturm [1, -1, 1, -1] [1, 1, -1, -1] dyadic max brackets x 10^9: [(10653913087, 10653913089), (38938741726, 38938741728)]
+n=5 Sturm [1, -1, 1, -1] [1, 1, -1, -1] dyadic max brackets x 10^9: [(10646262241, 10646262243), (38931571956, 38931571958)]
+Global amplitude < 3975/10^6; local amplitude > 397/10^5 on [10.5,10.7].
+n 1 integer log and rational coefficients [9076, -2611, -1069] maximal common divisor 1
+Independent n=1 Gauss-Legendre quadrature absolute error below 1e-58 on both intervals.
+n 3 integer log and rational coefficients [41679821635680, -11990537467573, -4909175917867] maximal common divisor 1
+n 5 integer log and rational coefficients [356646747560503372680960, -102600875471392753996912, -42006936584651957575888] maximal common divisor 112
+symmetric common divisor at n = 31 : 1
+symmetric common divisor at n = 51 : 164
+symmetric common divisor at n = 101 : 32
+symmetric common divisor at n = 193 : 10

@@ -1,0 +1,8 @@
+finite psi upper intercepts, natural logs, full range 134217728
+delta=1/500 A 63 upper-envelope max at 24137
+delta=1/1000 A 114 upper-envelope max at 59753
+delta=1/2000 A 229 upper-envelope max at 355111
+delta=1/4000 A 396 upper-envelope max at 3445943
+delta=1/6000 A 683 upper-envelope max at 3445943
+delta=1/8000 A 827 upper-envelope max at 3445943
+These bounds are global by Cor. 2.1 of Broadbent et al. and (3.36) of Rosser-Schoenfeld.

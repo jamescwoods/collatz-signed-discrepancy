@@ -1,0 +1,3 @@
+Tail M >= 2^131072: prime-sum onset, coefficient, error, and exponent-10 constants passed.
+20000 rigorous subinterval suprema; denominator and exponent constants passed
+10 simultaneous pairs computed with exact rational primitives; sign/nonzero tests: 24750

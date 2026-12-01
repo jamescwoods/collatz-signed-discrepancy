@@ -1,0 +1,7 @@
+m=1 unique minimum at k=2; strict quartic test m=2..16383, positive integer gap >= 5192296858534827628530496329220096 / 2^112
+bridge stop j, optimal available K,row exponent and ceiling exponent (millionths): 33554432 9463 4114077271 4114360
+target 4115000 tail margin bits floor 21498
+target 4114500 tail margin bits floor 4721
+target 4114400 tail margin bits floor 1365
+target 4114360 tail margin bits floor 23
+target 4114359 tail margin bits floor -10

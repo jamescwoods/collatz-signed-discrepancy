@@ -1,0 +1,24 @@
+q,start,M,g,S,marks-at-start,alpha: 3 -1 1 1 0 0 0
+q,start,M,g,S,marks-at-start,alpha: 3 -5 2 1 1/2 00 0
+q,start,M,g,S,marks-at-start,alpha: 3 -17 7 1 17/7 2110100 4/7
+q,start,M,g,S,marks-at-start,alpha: 3 1/5 1 1 0 0 0
+q,start,M,g,S,marks-at-start,alpha: 3 19/5 3 1 4/3 100 1/3
+q,start,M,g,S,marks-at-start,alpha: 3 23/5 3 1 2/3 000 0
+q,start,M,g,S,marks-at-start,alpha: 3 2471/295 6 2 1 000100 1/6
+q,start,M,g,S,marks-at-start,alpha: 3 233/101 6 2 13/3 024310 2/3
+q,start,M,g,S,marks-at-start,alpha: 3 3293/1201 7 1 9/7 0110000 2/7
+q,start,M,g,S,marks-at-start,alpha: 3 -2059/139 7 1 24/7 3221100 5/7
+q,start,M,g,S,marks-at-start,alpha: 5 17 3 1 4/3 100 1/3
+q,start,M,g,S,marks-at-start,alpha: 5 13 3 1 8/3 210 2/3
+d,start,M,g,b,S: 5 19 3 1 5 4/3
+d,start,M,g,b,S: 5 23 3 1 5 2/3
+d,start,M,g,b,S: 5 187 17 1 5 66/17
+d,start,M,g,b,S: 7 5 2 2 7 1
+d,start,M,g,b,S: 11 1 2 2 11 2
+d,start,M,g,b,S: 13 211 5 1 13 12/5
+d,start,M,g,b,S: 295 2471 6 2 295 1
+d,start,M,g,b,S: 1201 3293 7 1 1201 9/7
+d,start,M,g,b,S: 13 283 5 1 13 6/5
+d,start,M,g,b,S: 295 1121 3 1 5 4/3
+prior necklace rows (q,count): [(3, 34947), (5, 61187)]
+additional positive primitive 2<span<3, by (q,g>1): [((3, False), 335), ((3, True), 90), ((5, False), 2788), ((5, True), 627)]

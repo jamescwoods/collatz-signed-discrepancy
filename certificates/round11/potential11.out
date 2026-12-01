@@ -1,0 +1,15 @@
+rank-weighted unbounded dimer pressure (millionths, rounded up) 67654 mark entropy 239570
+near-slope power lower (millionths) 1477122 prefactor loss < 254 bits
+bounded or well-separated m>=2: charge <.94, exponent >1.65; m=1 forward exponent >1.63
+refined pressure, raw symbol charge and total (ceil billionths) 68861996 238986096 238987050
+all-m near-slope refined exponent floor millionths 1500626 prefactor loss < 334 bits; b>2^-335 M^(3/2)
+Round 11 log-form exponent 4.120 denominator exponent > 1.51 raw gain millionths 1512001 loss < 5789 bits
+Round 11 log-form exponent 4.1160 denominator exponent > 1.515 raw gain millionths 1516001 loss < 55664 bits
+Round 11 log-form exponent 4.115600 denominator exponent > 1.516 raw gain millionths 1516401 loss < 4112 bits
+Delta_h<=1/32 all m: denominator exponent lower (millionths) 2756082 prefactor loss < 201 bits
+unbounded E[(2^e-1)^2] <= .067 contradiction: bit rate (millionths, upper) 307918 vs 308600
+r 1 signed marginal on independent tile mask, entropy > 354627 millionths
+r 2 signed marginal on independent tile mask, entropy > 868413 millionths
+r 3 signed marginal on independent tile mask, entropy > 1423722 millionths
+r 4 signed marginal on independent tile mask, entropy > 1881087 millionths
+finite legal rational masks 288 bidirectional congruences 1108 positive hbar<=3/2 controls 3

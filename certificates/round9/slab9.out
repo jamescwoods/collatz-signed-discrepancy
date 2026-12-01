@@ -1,0 +1,61 @@
+Individual m from 16384 to 1048575 residual slopes 558 largest window (26, 190537, 301994)
+Inherited CF bands at width <=1.43, counting possible rank zero: 102
+Guarded Gibbs ceilings 1.0 1.811291 2.447785 2.897241 3.243316
+height cap 51/10 width 1 + 4267/10000 margin 78
+height cap 513/100 width 1 + 533/1250 margin 155
+height cap 257/50 width 1 + 266/625 margin 82
+height cap 2571/500 width 1 + 2127/5000 margin 167
+height cap 103/20 width 1 + 531/1250 margin 17
+height cap 129/25 width 1 + 4239/10000 margin 207
+height cap 11/2 width 1 + 3993/10000 margin 157
+height cap 28/5 width 1 + 3993/10000 margin 157
+height cap 23/4 width 1 + 3993/10000 margin 157
+height cap 59/10 width 1 + 3993/10000 margin 157
+height cap 6 width 1 + 3993/10000 margin 157
+height cap 32/5 width 1 + 477/1250 margin 304
+Complete tail for 5.142 .4253
+1 full 2.811291 64365
+2 partial 2.811291 116547
+2 partial 3.0 141973
+2 full 3.702807 52435
+3 partial 3.702807 70809
+3 partial 4.0 97545
+3 full 4.5508523 2709
+4 partial 4.5508523 3131
+4 partial 5.0 29337
+4 full 5.142 414
+Complete tail for 5.16 .423
+1 full 2.811291 65435
+2 partial 2.811291 118484
+2 partial 3.0 144040
+2 full 3.702807 54986
+3 partial 3.702807 74257
+3 partial 4.0 101270
+3 full 4.5508523 6946
+4 partial 4.5508523 8147
+4 partial 5.0 34848
+4 full 5.16 2432
+Complete tail for 5.14 .425
+1 full 2.811291 64505
+2 partial 2.811291 116800
+2 partial 3.0 142242
+2 full 3.702807 52768
+3 partial 3.702807 71259
+3 partial 4.0 98031
+3 full 4.5508523 3262
+4 partial 4.5508523 3785
+4 partial 5.0 30056
+4 full 5.14 1560
+Complete tail for 5.9 .397
+1 full 2.811291 77524
+2 partial 2.811291 140382
+2 partial 3.0 167407
+2 full 3.702807 83828
+3 partial 3.702807 113234
+3 partial 4.0 143375
+3 full 4.5508523 54850
+4 partial 4.5508523 64846
+4 partial 5.0 97143
+4 full 5.4777994 6263
+5 partial 5.4777994 6915
+5 partial 5.9 27680

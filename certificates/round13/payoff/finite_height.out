@@ -1,0 +1,12 @@
+all N >= 2^39 analytic prime cost in 1e-8: 98074338
+all heights: bit loss 1969 linear exponent ceil at 1e-8: 408649016
+all heights: bit loss 2381 linear exponent ceil at 1e-8: 407244336
+all heights: bit loss 3377 linear exponent ceil at 1e-8: 406195907
+all heights: bit loss 5207 linear exponent ceil at 1e-8: 405847393
+all heights: bit loss 6971 linear exponent ceil at 1e-8: 405673316
+all heights: bit loss 8647 linear exponent ceil at 1e-8: 405603719
+all heights: bit loss 10156 linear exponent ceil at 1e-8: 405541097
+all heights: bit loss 13334 linear exponent ceil at 1e-8: 405481969
+all heights: bit loss 18299 linear exponent ceil at 1e-8: 405447195
+optimal coefficient natural ceil exponent at 1e-8 405522154 bridge bits 16777216
+optimal coefficient ratio ceil exponent at 1e-8 405491755 bridge bits 33554432

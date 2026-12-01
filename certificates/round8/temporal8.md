@@ -1,0 +1,13 @@
+# Full-period terminal stencils
+
+For reduced slope `k/m`, choose `T` with `-kT=1 mod m` and `u=q^m 2^{-k} mod b`. Write `v=q^T 2^{-(kT+1)/m} mod b`, so `2 v^m=u^T mod b`. At fixed rank `i` the `g` starting sheets have numerators `Y_j u^t mod b` (the normalized numerator `Y` includes the lift). For an integer stencil `P(X)=sum a_h X^h` with `i+deg(P)<m`, the temporal output on sheet `t` is therefore congruent to `Y_j u^t P(v) mod b`. It occupies exactly `ord_(b/gcd(b,P(v))) u` residues and hence takes at least that many distinct actual values. The code checks these assertions using actual orbit values, including for negative `T`.
+
+Set `B=2^{-k/m}(2^Span-1)` and `z_j=2^{H_j/m}x_j`. Since `|z_{j+1}-z_j|<=B`, the absolute error of the numerator stencil relative to `Y_j P(2^{-1/m})` is at most `b B |T| sum h |a_h|`. Transferring the model to a fixed root `X` adds at most `b B min(j,M-j) 2^{-i/m} |P(2^{-1/m})|` (with `j` relative to the root). For a fixed-order product of `a` nondegenerate spacings and `T=O(m)`, these two errors before denominator clearing are `O(m+M/m^a)`. Outward dyadic root enclosures in the script test both bounds exactly.
+
+For a single good lifting multiplier across all fixed stencils, write `T=tau+sm`, so `v_s=v_0 u^s`. For every fixed spacing `d` and positive integers `L,S`,
+
+`prod_{s=0}^{S-1} gcd(b,v_s^d-1)^L <= (2^{d L!}-1)^(LS) b^(S+L)`.
+
+In the logarithm on the left, sum `log p` over each prime-power divisor `p^a|b` that divides `v_s^d-1`. If `ord_(p^a)(u^d)>L`, this can occur for at most `S/L+1` choices of `s`. If the order is at most `L`, then the modular relation above, raised to `d L!`, shows that `p^a` divides `2^{dL!}-1`. Sum the contributions and exponentiate. Summing these inequalities in logarithms over the finite spacing list bounds the loss for all the stencils with one choice of `s`. The prime powers are ordinary threshold divisors counted with multiplicity, rather than maximal prime-power factors only. The kernel of reduction on unit groups has size at most `gcd(b,P(v))`, so at most that factor of the order can be lost. For each fixed error tolerance take `S,L` large before sending the period to infinity.
+
+`temporal8.py` and `data8.py` run with a Python 3.8+ standard library. The first script checks primitive positive `q=3,5` necklaces of lengths up to ten over `{1,2,3}`, retaining `g>1`, `m>=2`, and span at most 2. It also deliberately checks modular-only stencils annihilating some or all sheet residues; these last controls do not satisfy the short-support rank hypothesis. All stencil stress counts and witnesses appear in `temporal8.out`.

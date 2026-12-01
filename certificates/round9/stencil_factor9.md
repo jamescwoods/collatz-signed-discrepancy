@@ -1,0 +1,17 @@
+# The leading moment form of an ideal planar stencil
+
+This strengthens the restricted two-scale lemma in stencil_floor9.md. It is independent of the three Collatz numerical bounds.
+
+**Theorem.** Let A,B be disjoint nonempty plane multisets, with n points each, and equal moments against all real polynomials of degree at most n−1. Let
+L(t,u) = sum over A of (tx+uy)^n minus the same sum over B.
+Then L is nonzero and is a product of n real linear forms. If the whole support is noncollinear, its n factors are pairwise nonproportional. Up to exceptional directions, the degree in h of L(h,1) is n; even in an exceptional direction it is n−1. For an order-n two-scale stencil at the minimal signed mass 2n, at most one growing mesh factor can be exchanged for a bounded factor.
+
+**Proof.** Write A_i(t,u),B_i(t,u) for the corresponding linear forms tx_i+uy_i. Newton's identities give equality of their elementary symmetric polynomials through degree n−1. Therefore
+prod_i(Z−A_i) − prod_i(Z−B_i) = −L/n.
+(The sign follows from Newton's n-th identity.) Evaluating at Z=A_1 proves L=n prod_i(A_1−B_i), with none of these factors zero by disjointness.
+
+Consider any projective root of L of multiplicity r. Take real linear coordinates on the plane so that its corresponding projection reads the coordinate d. Evaluating the projection polynomials at that root shows the two multisets of projected d's coincide, including multiplicities. More is true: evaluating the displayed product at any individual A_i shows that the multiplicity r equals the number of B points sharing its d-coordinate. Evaluating at B_i gives the corresponding count on the A side. Hence each of the s=n/r nonempty columns has exactly r points of each color. If r=n then s=1 and the support is collinear. Suppose 2≤r<n. Then s and r are both at least 2, and r+s≤rs=n. For each i=1,...,r and each j=0,...,s−1, the moment for x^i d^j agrees since i+j≤r+s−1≤n−1. The s column sums of the signed i-th powers of x annihilate these s Vandermonde rows, so they all vanish. Within every column the r positive and r negative x-coordinates have identical first r power sums. Newton's identities identify the multisets, contradicting disjoint supports. This proves simplicity. The degree assertion follows by examining the root at the projective point (1,0). ∎
+
+**Connection to discrete tomography.** At each projective root the direction projections of the two sets are identical, by the characteristic identity. With noncollinear support, r=1 in each of these directions, so there are n distinct equal X-rays, each of multiplicity one per color in each nonempty ray. Thus in the ideal case an integer stencil of this type also solves the geometric Problem 3 of Alpers and Tijdeman. Their 2007 J. Number Theory paper proves the geometric existence restriction n∈{2,3,4,6} and its implication from the geometric to the moment problem, and notes in §4 that the converse is unclear. Combining the lemma with their geometric restriction rules out a noncollinear integer stencil of optimal mass 2n at every other n. This gives no exclusion for a one-direction stencil, for larger mass, or for frequency dependence outside the stated polynomial class.
+
+Reference: A. Alpers and R. Tijdeman, The two-dimensional Prouhet–Tarry–Escott problem, J. Number Theory 123 (2007), 403–412, DOI 10.1016/j.jnt.2006.07.001. https://mediatum.ub.tum.de/doc/1392001/document.pdf

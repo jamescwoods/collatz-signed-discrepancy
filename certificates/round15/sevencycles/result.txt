@@ -1,0 +1,11 @@
+2 <= m < 2^128, span <= 2: baseline candidates, phase survivors, starts, maximum surviving period 31 4 40 571
+m < 128, mean h <=16: minimum, period, maximum caps; all returns 618 9893 97871449 [(1, 1)]
+intermediate/large exact sqrt-free CF certificate: checked up to log2(m) = 2048 with 57 bands, minimum width-two guarded surplus 19
+genuine rational controls {'low': (Fraction(3, 5), (1, 5), Fraction(2, 1), 2, 2), 'inside': (Fraction(227, 4661), (1, 3, 3, 7), Fraction(7, 2), 2, 2), 'outside': (Fraction(1, 463), (1, 2, 3, 12), Fraction(15, 2), 2, 1)}
+verified CF table cf_bands.txt rows 42 last log2(m) 4194304
+verified CF table cf_extension.txt rows 8 last log2(m) 16777216
+direct short-window partition and seam checks 24
+unrestricted affine slope /1e6 3392
+height cap p 117897/1000 price budget /1e7 238117 (max e,alpha lower /1e6,log_2 1/t) [(1, 2332, 9), (2, 2126, 10), (3, 2125, 10)] mean excess lower /1e6 2986
+width 1181/1000 cap 117897/1000 block 512 bits 5790297 p frontier at 1 bit 122.0502107942578
+width 591/500 cap 117897/1000 block 2048 bits 1801661 p frontier at 1 bit 119.04367093848413

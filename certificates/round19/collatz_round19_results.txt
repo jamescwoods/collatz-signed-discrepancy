@@ -1,0 +1,32 @@
+[A1] corner identity: 6000 random words/decompositions (q=3,5): mismatches = 0
+[A2] q=3 cycle through                  1: word [2] clamp checks ok=0 fail=0
+[A2] q=3 cycle through                 -1: word [1] clamp checks ok=0 fail=0
+[A2] q=3 cycle through                 -5: word [1, 2] clamp checks ok=4 fail=0
+[A2] q=3 cycle through                -17: word [1, 1, 1, 2, 1, 1, 4] clamp checks ok=84 fail=0
+[A2] q=5 cycle through                  1: word [1, 4] clamp checks ok=4 fail=0
+[A2] q=5 cycle through                 13: word [1, 1, 5] clamp checks ok=12 fail=0
+[A2] q=5 cycle through                 17: word [1, 3, 3] clamp checks ok=12 fail=0
+[A2] q=3 cycle through               19/5: word [1, 1, 3] clamp checks ok=12 fail=0
+[A2] q=3 cycle through               23/5: word [1, 2, 2] clamp checks ok=12 fail=0
+[A2] q=3 cycle through         15173/9823: word [1, 2, 1, 1, 3, 2, 1, 3] clamp checks ok=112 fail=0
+[A3] Theorem A on 3000 random rational cycles (incl. b' factor): violations = 0, max M/bound = 0.714
+[A4] with M >= 72,057,431,991 (Hercher) and |K ln2 - M ln3| > 2^-8725 H^-4.05445: no positive cycle factors into <= 34 periodic pieces with all b(v_i) <= 2^100
+[B] 2-piece templates v^n u^m, 1 <= n,m <= 60
+    v        u            inst  integer  lemma_fail  clamp_excl  |Δ|<.05(excl)  max_span  max_runs
+    (1,)     (2,)          3600       1          0        3598     13(   13)      30.0        60
+    (1, 2)   (1, 2, 2)     3600       0          0        3599     35(   35)      12.6       180
+    (1, 1, 2) (2,)          3600       0          0        3598     10(   10)      30.5       120
+    (1,)     (1, 2, 2)     3600       0          0        3599     14(   14)      30.5       120
+    (1, 2)   (3,)          3600       0          0        3599      7(    7)      60.0       120
+    (1,)     (1, 3)        3600       0          0        3597      9(    9)      40.7        60
+    (1, 1, 2) (1, 2, 1, 2, 2)  3600       0          0        3599     10(   10)      30.5       240
+[C] census q=3, K<=30: 20,528,530 rotation classes (6s)
+    R1 repulsion: #classes with reduced denominator b <= B  (observed / uniform-residue null)
+    D>0 (3x+1 side): B=1     :      1/      2.6  B=10    :      5/      5.1  B=100   :     30/     28.7  B=1000  :    116/    108.3  B=10000 :   1019/   1010.8  B=100000:  12150/  12321.6
+    D<0 (3x-1 side): B=1     :      2/      1.9  B=10    :      2/      2.2  B=100   :     16/     16.3  B=1000  :    190/    184.2  B=10000 :   3048/   3066.1  B=100000:   3877/   3871.0
+    integer classes (b=1): [(2, 1, '1'), (3, 2, '-7'), (11, 7, '-91')]
+    R2 selection (classes with b <= 1000, n=269): mean span percentile = 0.496 ± 0.017  (null 0.5);  mean runs percentile = 0.511
+       flat (Span<=1.5) classes among small-b: observed 38 vs null 37.2 (same-(K,M) baseline)
+    R3 gcd(C,|D|)=1 rate: flat classes 0.9360 (n=9879), all classes 0.9316, uniform-null 0.9312; <=1 defect: 0.9448 vs null 0.9325 (n=707)
+[D] heuristic E[# integer cycle classes], gcd(K,M)=1, |D|>1, K<=400: D>0 total 2.41 (K>=12: 1.280);  D<0 total 0.92 (K>=12: 0.543)
+    largest single (K,M) terms: (8,5,+) 0.54, (5,3,+) 0.40, (19,12,-) 0.37, (11,7,-) 0.22, (7,4,+) 0.11, (4,3,-) 0.09, (27,17,+) 0.06, (13,8,+) 0.06

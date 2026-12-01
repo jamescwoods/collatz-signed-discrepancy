@@ -1,0 +1,5 @@
+2 <= m < 2^128, span <= 2: baseline candidates, phase survivors, starts, maximum surviving period 31 4 40 571
+m < 128, mean h <=16: minimum, period, maximum caps; all returns 618 9893 97871449 [(1, 1)]
+intermediate/large exact sqrt-free CF certificate: checked up to log2(m) = 2048 with 57 bands, minimum width-two guarded surplus 19
+independent directed CF rows 42 band ends 2048 4194304 positive budget 188
+independent directed CF rows 8 band ends 4194304 16777216 positive budget 599076

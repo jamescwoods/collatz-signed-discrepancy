@@ -1,0 +1,14 @@
+q 3 totals {'full order': 21744, 'partial gcd': 22, 'tested': 21744}
+entries are q, word, denominator, gcd, spacings, s, P(v) mod b, recovered order
+  full order (3, (1, 3, 3, 3), 943, 2, (), -1, 1, 2)
+  partial gcd (3, (1, 2, 3, 2, 3, 3, 3, 3), 1042015, 4, (1,), 0, 390755, 4)
+  tested (3, (1, 3, 3, 3), 943, 2, (), -1, 1, 2)
+q 5 totals {'full order': 6548, 'partial gcd': 1828, 'tested': 6548}
+entries are q, word, denominator, gcd, spacings, s, P(v) mod b, recovered order
+  full order (5, (1, 3, 3, 3), 399, 2, (), -1, 1, 2)
+  partial gcd (5, (1, 3, 3, 3), 399, 2, (1,), 0, 249, 2)
+  tested (5, (1, 3, 3, 3), 399, 2, (), -1, 1, 2)
+modular stress only: q,b,d,gcd,retained-order 5 399 18 399 1
+modular stress only: q,b,d,gcd,retained-order 3 943 40 41 1
+modular stress only: q,b,d,gcd,retained-order 3 1042015 48 1105 2
+exact geometric-mean gcd inequalities 912

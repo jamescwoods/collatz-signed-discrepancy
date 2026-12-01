@@ -1,0 +1,8 @@
+mesh-free analytic cutoff check: D >= 512; κ(unconditioned) <= 195/16
+12 signed monomials, 9 nonconstant squared-multiplier terms
+D >= 4096; grid 4096 near samples 53249
+sampled normalized excess <= 1e-5: True
+validated near and far bounds for normalized excess: 25116 /1e6 and 5/64
+six-difference unconditioned multiplier <= 207/16 < 13
+conditioning factor at most D/(D-6)
+small exact nondegeneracy probabilities passed

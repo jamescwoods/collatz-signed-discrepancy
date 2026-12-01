@@ -1,0 +1,11 @@
+paired limiting r 2 H < 181129/100000
+paired limiting r 3 H < 244777/100000
+paired limiting r 4 H < 300053/100000
+Entropy dual directed rational bounds passed.
+Laurent total-energy and trimmed exact-moment comparisons: 364
+Exact adversarial entropy laws certified below jitter with 2pi e < 17.1: 182 / 182
+Short binary cell tests including a single retained position: 1928
+Eligible-density padded cells stress comparisons: 3
+Largest rigorous entropy upper endpoints across mask tests (D=2,3; trim=12D):
+1.000 2.000 3.000 4.000 5.000 6.000 7.000 8.000 9.000 10.000 11.000 12.000 13.000
+D=3,11,17 finite covariance recursions, centered-energy bounds: 216

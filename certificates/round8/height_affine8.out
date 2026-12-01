@@ -1,0 +1,16 @@
+levels,mode,partial lower power,upper power,log2 prefactor,bit cost,margin in bits
+1 full - 3 5 1 96722
+2 full - 4 7 479/250 101679
+3 full - 5 9 497/200 101271
+4 full - 6 11 729/250 83755
+5 full - 7 13 651/200 54201
+6 full - 37/5 0 3659/1000 79629
+7 partial 37/5 37/5 15 193/50 102317
+7 partial 8 8 15 193/50 131919
+7 full - 213/25 0 193/50 21286
+8 partial 213/25 213/25 17 2073/500 23070
+8 partial 9 9 17 2073/500 39183
+8 full - 229/25 1024 2073/500 1750
+All continuous slabs passed. Least lower bound: 1750 bits.
+8 partial 213/25 213/25 0 2073/500 23085
+8 partial 879/100 879/100 0 2073/500 32148

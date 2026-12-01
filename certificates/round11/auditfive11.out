@@ -1,0 +1,3 @@
+phase determinant vs independent direct m enumeration to 65535: 119515 positive coprime rows tested; 189 surviving rows matched
+all hard rows: independent rolling prime powers; 14 rows 22235 odd root candidates
+distinct past-clock phase partition tests pass 2907

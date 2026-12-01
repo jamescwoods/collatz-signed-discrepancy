@@ -1,0 +1,12 @@
+11 stationary points, in increasing t, upper log2 heights in millionths: [-4007879, -3983325, -3983325, -3983362, -3983325, -3985415, -3983325, -3985855, -3995501, -3983325, -3987696]
+rounding factors, integral upper / lower bits 190 0
+base rates log2 (clear, a1) and a1 rounding bits: 488590912 6514306312 354
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.00007 4.1160 55403 4115958765
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.000018 4.1158 210499 4115771729
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.000004 4.11574 944587 4115721376
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.0000002 4.11571 20775470 4115707709
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.0006 4.118 8030 4117865872
+delta, exponent, certified loss bits, sharp upper exponent in billionths 0.001 4.120 5528 4119306139
+n 1 normalized integer triple bits [361, 360, 358] 64-node independent quadrature rel error < 1e-70
+n 3 normalized integer triple bits [389, 387, 386] 64-node independent quadrature rel error < 1e-70
+n 5 normalized integer triple bits [400, 398, 397] 64-node independent quadrature rel error < 1e-70

@@ -1,0 +1,141 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.79in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,microtype}
+\microtypesetup{expansion=false}
+\usepackage[colorlinks=true,urlcolor=teal]{hyperref}
+\definecolor{ink}{RGB}{23,70,75}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\newcommand{\head}[1]{\par\smallskip{\Large\bfseries\color{ink}#1}\par\medskip}
+\newcommand{\sh}[1]{\par\smallskip{\bfseries #1}\quad}
+\newcommand{\Sp}{\operatorname{Span}}\newcommand{\E}{\mathbb E}\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\lo}{\log_2}
+\hypersetup{pdftitle={Hierarchical Differences on Collatz Cycle Ranks}}
+\begin{document}
+{\small\scshape Discrete number theory\hfill 29 November 2026}\par\hrule\medskip
+{\LARGE\bfseries\color{ink} Hierarchical differences on Collatz cycle ranks\par}\medskip
+\textbf{Every nontrivial positive integer classical Collatz cycle with coprime counts of halvings and odd steps has discrepancy span greater than $13/10$ at every period and greater than $1.42685$ at every sufficiently large period.}
+
+\head{1. The three bounds}
+Write $M\ge2$ for the number of odd steps, $K_j$ for the accumulated halvings, $K=K_M$, and assume $\gcd(K,M)=1$. A positive rational row means a periodic orbit of odd-over-odd rationals under $x\mapsto(3x+1)/2^{v_2(3x+1)}$. Its reduced denominator $b$ is common to its rotations. If $C=\sum_{j=0}^{M-1}3^{M-1-j}2^{K_j}$ and $\mathcal D=2^K-3^M$, then $b=\mathcal D/\gcd(\mathcal D,C)$. The span is the range of $K_j-jK/M$. None of the conclusions restricts the number of intervals of raised ranks.
+
+\begin{center}\small\begin{tabular}{p{.38\linewidth}p{.54\linewidth}}\toprule
+Setting & Conclusion\\\midrule
+Positive integers, every $M$ & $\Sp>5/4$ with Rhin's all-height exponent. A separate explicit homogeneous logarithmic-form bound gives $\Sp>13/10$. Both use a finite certificate without Hercher.\\
+Positive integers, sufficiently large $M$ & $\Sp>28537/20000$. The last exceptional period has no numerical upper bound here.\\
+Positive rationals, $\Sp\le4/3$ & $b>M^{798/625}$ for all sufficiently large $M$.\\\bottomrule
+\end{tabular}\end{center}
+
+The odd values, when rearranged by discrepancy rank, lie close to a decreasing geometric progression. One signed sum will encode several independently chosen ranks. To decode it, remove the terms in decreasing order of their typical size. To bound its information from above, determine its residue modulo $3^\ell$ from the backward valuation clock and one signed sum of lift bits at each eligible time. Determinants of shifts reduce the number of terms used by this encoding. A comparison with the geometric progression recovers partial information even immediately below a height at which strict monotonicity is guaranteed.
+
+\sh{Effective inputs.} The $5/4$ proof uses the published all-height logarithmic-form estimate and exact finite arithmetic. For $13/10$ we derive a homogeneous estimate separately. Its proof and independent check, the 62 height slabs, and all source constants are in \texttt{pade7.md}, \texttt{g2\_audit.md} and \texttt{thirteen\_tenths.md} in the verification archive. The $1.42685$ and denominator conclusions use the published large-height theorem with unspecified onset.
+
+\sh{What failed and what replaced it.} The seven-term three-level mark can be more entropic than a binomial of order seven (p. 4). A finite-support entropy comparison suffices. The large-height argument needs only monotonicity through order $r-1$. At smaller heights a bound on the number of remaining rank choices takes its place.
+
+\sh{Rank coordinates.} Rotate to minimum $H_j=MK_j-jK$ so the minimum is zero. Set $i=H_j\bmod M$, $H_j=i+Me_i$. The $M$ ranks are distinct and $e_0=0$. In the strip of interest $e_i\in\{0,1\}$ and $e_i=0$ outside $[1,B]$, $B\le\beta M$ when $\Sp\le1+\beta$. Put $X=x_0$, $g=2^{-1/M}$, $y_i=2^{e_i}x_j$. The next rank is $i'=(i-K)\bmod M$ and the base valuation is $d_i=(K+i'-i)/M$. We use
+\[
+ 2^{d_i} y_{i'}=3y_i+1+e_i,\qquad
+ |y_i-Xg^i|\le g^i\min(j,M-j)2^{-K/M}(2^{\Sp}-1).\tag{1}
+\]
+Indeed $\delta_{j+1}=d_i+e_{i'}-e_i$, giving the first equality. Set $h_j=2^{H_j/M}$, $z_j=h_jx_j$, $a=3\,2^{-K/M}<1$. Then $z_{j+1}=a(z_j+h_j/3)$. By periodic iteration $(1-a)z_j$ is a convex average of the $ah_i/3$. Thus consecutive $z$ differ by at most $a(2^{\Sp}-1)/3$ in absolute value. Take the shorter cyclic path from $z_0=X$ and multiply by $g^i$. In particular the common error is at most $E=M(2^{1+\beta}-1)/6\le M/2$.
+
+\newpage
+\head{2. What the signed sum determines}
+Fix a backward window of $\ell$ steps. Partition the ordinary terminal ranks $0,\ldots,M-1$ into consecutive cells on each of which the base letters and eligibility of every visited rank are constant. There are at most $T=4(\ell+1)$ cells. Indeed with $v=K\bmod M$ the previous ranks are translates by $jv$, the base uses one wrap comparison with $v$, and eligibility has two endpoints. The wrap cuts for consecutive letters share endpoints, giving at most $3(\ell+1)$ circular cuts, plus a cut at zero. Shortening the right end of each cell by $L$ ranks restricts centers so that any forward shift between 0 and $L$ remains in the original cell. The finite certificate may also discard small cells. Sample a cell $C$ with probability $n'_C/N$ where $n'_C$ is its retained size and $N=\sum n'_C$. In it sample $r$ independent uniform centers $J_0,\ldots,J_{r-1}$.
+
+Let $P_0=1$. For each $1\le m<r$ choose an independent random polynomial in the shift operator $T_+f(j)=f(j+1)$. Up to sign and translation it is a product of $m$ factors $T_+^{h_i}-1$ with $1\le h_i\le D'$, total support in $[0,mD']$ and sum of absolute coefficients at most $2^m$. Concrete distributions are on p. 3. Write $Z_m(j)=P_m(T_+)y_j$ and $V=b\sum_m Z_m(J_m)$, an integer. Applying (1) to the signed terms at each of the preceding $\ell$ times gives the recurrence with the same base letter and additive term $b(1+W)$, where $W$ is that time's signed sum of bits. The coefficients sum to one. Since 2 is a unit modulo $3^\ell$, all these marks and $C$ determine $V\bmod3^\ell$ by iteration. As $|V|\le(2^r-1)b(X+M/2)$, $3^\ell>2^{r+1}b(X+M/2)$ recovers $V$ uniquely. The shifts themselves need not be encoded.
+
+\sh{Strict peeling.} Take $M\ge2D'$ and $X\ge C_rM^{r+1}$ with $C_r=2^{2r+1}$. For $0\le h\le M$ one has $h/(2M)\le1-g^h\le h/M$ by concavity and $1-e^{-x}\le x$. For fixed nondegenerate shifts the model level is a signed magnitude $Xg^{j+s}\prod_i(1-g^{h_i})$, where $j+s$ is its smallest rank. Its adjacent difference has constant sign and magnitude at least $X\prod h_i/(2^{m+2}M^{m+1})$. The error in that difference is at most $2^{m+1}E\le2^mM$. The height condition leaves at least half the model gap for every $m<r$. In particular level $r-1$ is strictly monotone. The $r$th difference has fixed sign; monotonicity of that difference would require one more order of control. Coincident subset sums do not affect these product identities.
+
+The size of a level $m$ is at most $X(D'/M)^m+2^m E\le2X(D'/M)^m$. Once lower levels are specified, the remaining tail after $m$ has magnitude at most $4X(D'/M)^{m+1}$. Divide its doubled width by the adjacent gap. At each $m<r-1$ there are at most $1+2^{m+6}(D')^{m+1}/\prod h_i$ candidate ranks; at $m=r-1$ there is at most one. Therefore
+\[
+ H(V\mid C)\ \ge\ r(\lo N-\lo T)-\lo F_r,\qquad
+ F_r=\prod_{m=0}^{r-2}\big(1+2^{m+6}(D')^{m+1}\big).\tag{2}
+\]
+Indeed condition on the independent shifts first. The centers have conditional entropy $r(\lo N-H(C))$ before $V$ is given; after it they lie in a fiber of size at most $F_r$. Forgetting the shifts can only raise the entropy of $V$. Multiplying by $b$ leaves every width-to-spacing ratio unchanged.
+
+\sh{Partial peeling.} At any height, for fixed $r,D'$, the model's adjacent spacing is $\gg_{r,D'}X/M^{m+1}$. After earlier ranks are removed, the error from the current model plus all higher terms is $O_{r,D'}(M+X/M^{m+1})$. Consequently at most $O_{r,D'}(1+M^{m+2}/X)$ choices of the current rank remain. This follows by monotonicity of the \emph{model}, even if the actual values are unordered.
+
+\newpage
+\head{3. Finite cells and the cost of a difference}
+For independent uniform $u,v\in\{0,\ldots,D-1\}$ put $z=e^{2\pi i\xi}$, $\phi_D=\E z^u$. Then $\E|z^u-z^v|^2=2(1-|\phi_D|^2)$. Conditioning on $u\ne v$ multiplies this by $D/(D-1)$, since equality contributes zero. Independent pairs at level $m$ thus cost at most $[2D/(D-1)]^m$ uniformly in frequency.
+
+\sh{Determinants.} An alternative block of order $t(t-1)/2$ draws distinct offsets $u_i$ and uses $\det(z^{ju_i})_{i=1,\ldots,t;\,j=0,\ldots,t-1}=\prod_{i<j}(z^{u_j}-z^{u_i})$. It has at most $t!$ unit signed summands. For iid rows before conditioning, expanding the two determinants and relabeling permutations gives $\E|\det|^2=t!\det\Gamma$, where $\Gamma$ is the second-moment Gram matrix of one row. Its diagonal entries are one, so $\det\Gamma\le1$. The spectral cost after conditioning is at most $t!D^t/(D)_t$, with $(D)_t=D(D-1)\cdots(D-t+1)$.
+
+A second block has order $t^2$. Take independent $U_i=A_i-B_i$ for independent uniform offsets. Require nonzero, pairwise distinct $|U_i|$. Each atom has probability at most $1/D$, so the event has probability at least $1-t^2/D$. With $x_i=z^{U_i}$ use $\det(x_i^j-x_i^{-j})_{i,j=1}^t$, translated by $t(t+1)(D-1)/2$. Factoring each row gives $\prod_i(x_i-x_i^{-1})\prod_{i<j}(x_j-x_i)(1-(x_ix_j)^{-1})$: the remaining column $j$ is monic of degree $j-1$ in $x_i+x_i^{-1}$ by the second-order power recurrence. Thus all $t^2$ spacings are nonzero and at most $2D$; the determinant expansion puts its support in $[0,2t^2D]$. The independent-row Gram matrix now has diagonal $2-2|\phi_D(2j\xi)|^2\le2$. Its cost is at most $2^t t!/(1-t^2/D)$. In both constructions a row swap or a sign flip makes the law sign-symmetric. Products of independent blocks multiply costs; write $w_m$ for the resulting bound, $w_0=1$.
+
+\sh{No periodic boundary assumption.} At a past time let $f$ be its mark on a full eligible cell of size $n$. Extend $f-1/2$ by zero to $\mathbb Z$. On retained centers the original and centered level agree for $m>0$. On all integer centers Parseval follows by integrating the finite Laurent sum term by term; off-diagonal monomials integrate to zero. Dropping all outputs outside the retained set decreases the energy. Thus $n'\E|P_m f(J_m)|^2\le w_m n/4$. By independence and sign symmetry, different levels have zero covariance conditional on the cell. On ineligible cells $W=0$. With $n/n'\le1+1/J$, an eligible conditional variance is at most $U=[1+(1+1/J)\sum_{m=1}^{r-1}w_m]/4$. Adding an independent uniform $[-1/2,1/2]$ gives differential entropy $H(W)$ in bits (disjoint unit bins) and variance $\Var W+1/12$. Nonnegative relative entropy against a Gaussian with the same mean and variance gives $h_r=\frac12\lo(2\pi e(U+1/12))$ as an upper bound. Therefore
+\[
+ H(V\mid C)\le\ell (B/N)h_r.\tag{3}
+\]
+
+\sh{Finite-support improvement.} If a signed mark uses $n_*$ unit summands, $2W-1$ is odd in $[-n_*,n_*]$. Use comparison weights $t^{(2W-1)^2}/Z$, $Z=2\sum_{a=1,3,\ldots,n_*}t^{a^2}$, $1/2\le t<1$. Relative entropy gives $H(W)\le\lo Z-\E[(2W-1)^2]\lo t$. In the cell-weighted sum, the leading bit contributes exactly $1$ to the squared centered mark times four, and $n'\le n$. The eligible cell sizes sum to $B$. Thus (3) holds even without the size guard with $h_r=\lo Z-(\sum_m w_m)\lo t$. For occupancy $\alpha=|A|/B$, centering higher levels at $\alpha$ gives $1+4\alpha(1-\alpha)\sum_{m\ge1}w_m$ instead, since the eligible bits have total centered square $B\alpha(1-\alpha)$. For $B=0$ the mark is deterministic.
+\newpage
+\head{4. Numerical bounds on the height slabs}
+Write $\theta=\lo3$ and measure the height by $p=\log_M\max(M,X)$. For a positive cycle $2^K>3^M$. At any rotation, summing the affine formula with $K_j\le jK/M+\Sp$ gives $x_{\max}\le2^{\Sp}/(2^{K/M}-3)\le2^{\Sp}M/(3\Lambda)$ for $\Lambda=K\ln2-M\ln3>0$. If $K\ge2M$ then $x_{\max}\le4$ in this strip. Positive integers other than the trivial cycle satisfy $K<2M$ by multiplying $3+1/x_j$ over the cycle. In $M<K<2M$, Rhin's all-height bound $\Lambda\ge K^{-13.3}$ gives $X<2^{14}M^{14.3}$. Bondareva--Luchin--Salikhov give $\Lambda>K^{-4.116201}$ above an unspecified threshold, so ultimately $p\le5.116201+o(1)$.
+
+\sh{Asymptotic slab optimization.} On a subsequence let $p$ converge and let $b\le M^\gamma$. At fixed shifts of bounded range, (2) and partial peeling give an entropy lower bound in units of $\lo M$ of at least $r-\sum_{m<r}(m+2-p)_++o(1)$ for $p>1$. One can always obtain coefficient one from a single valuation factor: two equal factors of length $\ell$ have distinct odd ending numerators differing by a multiple of $2\cdot 3^\ell$, from the iterated affine relation. They cannot coincide as values by coprimality. Taking $2\cdot3^\ell>b x_{\max}$ makes every factor distinct. Its entropy is at most $\lo(3(\ell+1))+\beta(\ell+1)$ by encoding the base arc and eligible bits. This also handles $X<M$.
+
+Use $\ell=\lceil\log_3(2^{r+1}b(X+M))\rceil+1$. At fixed $D$, $N/M\to1$ and $\lo T=o(\lo M)$. Let $D\to\infty$ \emph{after} taking the large-$M$ limit. For $r=1,2,3,4$ the term counts with the triangular block are $1,3,7,13$; the limiting spectral sum equals the term count. The four rigorous finite-support entropy ceilings are
+\[
+ h=(1,\ 1.811278126,\ 2.447753933,\ 2.897193197).
+\]
+For $r=1,2,3$ and $r+1\le p\le r+2$ the necessary inequality from (2)--(3) and partial peeling is
+\[
+ \theta\max\{r/h_r,(p-1)/h_{r+1}\}\le \beta(p+\gamma).
+\]
+Use 1 on $1\le p\le2$, and $4/h_4$ on $5\le p\le5.116201$. For integers, divide by $p$; the two competing terms decrease and increase, respectively. At $\beta=1/3$ the necessary lower bound on $\gamma$ is $3\theta$ times their maximum minus $p$, again with opposite slopes. Each interior minimum is at $p=1+r h_{r+1}/h_r$. The three thresholds and top endpoint follow. Entries are rounded down.
+\begin{center}\small\begin{tabular}{rrrr}\toprule
+Levels & Height $p$ (approx.) & Required $\beta$ for integers & Required $\gamma$ at $4/3$\\\midrule
+1,2&2.811278&0.563787&1.943609\\2,3&3.702792&0.472644&1.547519\\3,4&4.550839&0.426855&1.276815\\4, top&5.116201&0.427714&1.448618\\\bottomrule
+\end{tabular}\end{center}
+For $K\ge2M$ and $b\le M^\gamma$ the one-factor inequality with $x_{\max}\le4$ forces $\gamma\ge\theta/\beta$ asymptotically. Thus the rational result covers every positive coprime row. All the decimal ceilings are directed rational evaluations of $\lo(Z/t^{n_*})$, as documented in \texttt{asym7.py}. No binomial distribution has been assumed.
+
+\sh{The diagnostic mask.} In the independent-pair construction the periodic mask $001011$ has limiting three-level probabilities proportional to $(17,91,273,483,483,273,91,17)$, of total $1728$. The associated entropy is $2.447724747\ldots$ bits. This exceeds the binomial value $2.446639751\ldots$. Both distributions and a finite-interval realization are verified in \texttt{binomial7.py}. The gap from the certified general upper bound is below $0.000030$ bits.
+\newpage
+\head{5. The all-period certificate}
+For $M<2^{14}$, the cycle minimum satisfies $x_{\min}\le M2^K/(3(2^K-3^M))$ by $\Lambda\le M/(3x_{\min})$ and $\Lambda\ge1-3^M/2^K$. Use the least $K$ with $2^K>3^M$ to maximize this bound. Its largest integer part is $285820186$. The supplied 16-step shortcut sieve and exact iteration certify descent of every odd start from three to this bound. The direct residual checks cover $9224083$ starts in $2115$ residue classes.
+
+For $2^j\le M<2^u$ below $2^{262144}$, find reduced $a/q$ with $q>2^u$ and $2^{u+1}|q\theta-a|<1$. Then $qK-Ma\ne0$ gives $q(K-M\theta)>1/2$, hence $\Lambda>1/(4q)$ and $x_{\max}<8\cdot2^uq$. Choose the least $\ell$ with $2\cdot3^\ell>8\cdot2^uq$. The single-factor inequality on p. 4 contradicts $[3(\ell+1)]^b2^{a'(\ell+1)}<2^{bj}$, with $a'/b=1/3$ on $14\le j<36$ and $1/2$ thereafter. The 108 contiguous slabs, with exact rational bounds on both logarithms, are in \texttt{cf7.out}. The first has $(j,u,\ell)=(14,15,21)$ and the last $(244422,262144,330793)$.
+
+
+\sh{Infinite tail at $5/4$.} Put $j_0=262144$, $D=32768$, $D'=4D$, $J=16384$, $C_r=2^{2r+1}$ for $r\ge2$. These constants hold in each row. One additional order-six polynomial is used: for $x_i=z^{U_i}$ take $\prod_{i<j}(x_i-x_j)\prod_i(x_i^2-x_jx_k)$, where $j,k$ in the second product are the other two indices. After a fixed translation and conditioning against six zero spacings, this gives twelve signed terms and spectral cost $\le13D/(D-6)$; the all-frequency derivation is in \texttt{g2\_audit.md}. The table gives the upper power of $M$ on each slab, entropy cap, log fiber loss rounded up, and the guaranteed entropy margin in bits at $j_0$, rounded down.
+\begin{center}\small
+\begin{tabular}{rrrrr@{\hspace{1.4em}}rrrrr}\toprule $r$&$p$&$h_r$&fiber bits&margin&$r$&$p$&$h_r$&fiber bits&margin\\\midrule
+1&3&1.000&0&138071&8&10&4.175&540&370078\\
+2&4&1.916&24&207312&9&11&4.550&689&288849\\
+3&5&2.485&65&272526&10&12&4.779&856&249034\\
+4&6&2.916&124&324904&11&13&5.092&1041&145109\\
+5&7&3.255&201&368249&12&55/4&5.477&1244&30242\\
+6&8&3.659&296&362041&$13^*$&14&5.701&1465&40263\\
+7&9&3.874&409&392739&13&143/10&5.701&1465&35120\\\bottomrule\end{tabular}
+\end{center}
+The first slab has $X<C_2M^3$. Full rows start at $C_rM^{r+1}$, with upper endpoint the next such threshold except that row 12 stops at $M^{55/4}$. The starred row runs from there through $C_{13}M^{14}$: levels through 11 are monotone, the last term has error $\le2^{11}M$ and model spacing $\ge X/(2^{14}M^{13})$. Its extra ambiguity costs at most $j/4+28$ bits, deducted in the margin. The final row uses Rhin's $2^{14}M^{14.3}$ upper bound.
+
+Set $L=(r-1)D'$. Discard cells with $n<(J+1)L$ and trim $L$ ranks from the others. Then $N\ge M-(J+1)LT\ge\eta M$, $\eta=1-2^{-20}$. For an upper bound $X<2^cM^p$, put $\theta_0=792481/500000$ and $E_r=[p+(p+c+r+2+\theta_0)/j_0]/\theta_0$. Taking $\ell=\lceil[p(j+1)+c+r+2]/\theta_0\rceil$ gives $\ell\le E_rj$ and permits exact residue recovery. With $t=\lceil\lo(40j_0)\rceil$, the bounds $T\le40j$, $\lo T\le tj/j_0$ and $\lo N\ge j-1$ extend from $j_0$ by monotonicity of $\log(40j)/j$ and $j/2^j$. For a full row $r\ge2$ the margin at $j_0$ is at least $r(j_0-1-t)-\lceil\lo F_r\rceil-E_rj_0h_r/(4\eta)$, and scales at least as $j/j_0$. Row one uses $j_0-t-(E_1j_0+1)/4$. The complete integer comparisons are in \texttt{quarter7.py}. Hercher's $M>7.20\cdot10^{10}>2^{36}$ extends the finite span-$3/2$ result down to all $M<2^{262144}$; the main theorem uses its own sieve.
+\newpage
+\head{6. Independent checks and the remaining bounds}\small
+\sh{Controls.} Exact orbit arithmetic with denominator clearing gives the following values. The height column refers to the value after rotation to the least discrepancy, which need not be the displayed cycle representative.
+\begin{center}\small\begin{tabular}{rrrrr}\toprule
+Multiplier & Representative & $(M,K)$ & Span & Root $X$\\\midrule
+3&$-5$&(2,3)&$1/2$&$-7$\\
+3&$-17$&(7,11)&$17/7$&$-91$\\
+3&$19/5$&(3,5)&$4/3$&$49/5$\\
+3&$23/5$&(3,5)&$2/3$&$37/5$\\
+3&$3293/1201$&(7,13)&$9/7$&$3293/1201$\\
+5&17&(3,7)&$4/3$&43\\
+5&13&(3,7)&$8/3$&83\\\bottomrule\end{tabular}\end{center}
+The negative examples fail the positive-height hypothesis. The rational examples occur at small periods. At multiplier five both the modular clock and the height estimate use five in place of three; the all-height two-log estimate used here is specific to two and three. When a lift reaches two, the additive term in (1) is $2^{e_i}$, not $1+e_i$.
+
+The complete $96134$-row census produced $1345963$ state checks and $8786513$ finite differences in the two multipliers, with no failed assertions. Of the individual finite differences, $32$ met the sufficient sign-forcing test. Separate exactly enclosed, deliberately perturbed geometric progressions exercise the high-order height hypotheses through level 13. The ancestry and signed orbit checks, finite-interval energy computations, interpolation checks and every finite constant comparison are included in the archive. Finite computations do not test the unspecified asymptotic onset.
+
+\sh{Two limits of the method.} The independent-pair construction alone gives all-period span $>1.1908$ and the ordinary determinants alone $>1.2337$. That $2^r-1$ summands might be necessary is false. At order $m$ take the largest triangular $t(t-1)/2\le m$ and fill the residual order, below $t$, with simple pairs. The block uses at most $t!2^t$ signed terms. With $D$ tending to infinity after the choice of $r$, the logarithm of the sum of spectral costs for the first $r$ levels is $O(\sqrt r\log r)$. Thus these mark entropy caps divided by $r$ tend to zero. Period growth alone does not supply the height $M^{r+1}$ to exploit unlimited levels.
+
+At the actual asymptotic height $p=4.55084\ldots$ the conversion of mark bits to distinguishable ranks is already too weak for span $3/2$ with the four-level estimates in this note. There is a lower bound on what the uniform-frequency and Gaussian comparison can certify. Any nonzero integral order-$m$ stencil needs at least $2m$ unit signed terms: split its coefficients into positive and negative multisets. If each size were $s<m$, vanishing of the first $m$ moments and Newton's identities through $s$ would make the multisets identical. Thus the squared coefficient norm is at least $2m$. Integrating the squared multiplier forces the summed uniform costs to be at least $1+r(r-1)$. At $p=207/20$, even the partial information $\min(r,p-1)$ and this best possible jitter cost miss span $4/3$ for every $r$ (exact tests in \texttt{peel7.py}). This obstruction leaves open estimates using the actual marks jointly across times.
+
+\sh{External estimates.} For integer $b_0,b_1,b_2$, $H=\max(|b_1|,|b_2|)\ge2$, Waldschmidt states $|b_0+b_1\ln2+b_2\ln3|\ge H^{-13.3}$ and then distinguishes a stronger asymptotic bound. Bondareva--Luchin--Salikhov, Theorem 1, gives the exponent $4.116201$ for $H\ge H_0$ and supplies no numerical $H_0$ there. Set $b_0=0,b_1=K,b_2=-M$. We found no stronger published bound with a verified numerical onset to substitute in the main effective table. Our own homogeneous estimate uses simultaneous integrals on $[2,3]$ and $[3,4]$. Their integrand is $(x-2)^{6n+d}(x-3)^{7n}(x-4)^{4n}/x^{7n+1}$ with $n$ odd and $d$ chosen from the sign of $\Lambda$. After multiplying by $\operatorname{lcm}(1,\ldots,10n+1)$, the two errors have opposite signs and their integer linear combination has a nonzero integer part. Explicit endpoint and coefficient comparisons yield $|\Lambda|>2^{-124}M^{-10}$ for $M\ge2^{131072}$, hence $X<2^{125}M^{11}$. For $13/10$, take nine full levels through $M^{10.47}$, then ten partially recovered levels on 53 subslabs. For $X\ge M^p$ the last coordinate costs at most $21+(11-p)(j+1)$ bits. The narrowest of the 62 margins exceeds $11350$ bits. We make no priority claim for this two-logarithm estimate.
+\begin{center}\small
+\href{https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/50.pdf}{Waldschmidt, printed p. 19}\quad
+\href{https://www.mathnet.ru/eng/cheb619}{Bondareva--Luchin--Salikhov (2018), Theorem 1}\quad
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html}{Hercher (2023), Corollary 24}
+\end{center}
+\end{document}

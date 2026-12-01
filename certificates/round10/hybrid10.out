@@ -1,0 +1,37 @@
+finite Gibbs upper and directed discounts
+5 439779/200000 324623/10000000 0
+10 2707463/1000000 347851/2000000 1141/10000000
+11 2776461/1000000 40813/200000 119/400000
+10 single-time high-power break-even c lower bound 379460394/2897193197 130975
+11 single-time high-power break-even c lower bound 482928788/2897193197 166688
+conditional integer c=0 beta in millionths 460619
+conditional full denominator gamma in millionths 1793409
+profile 23/50 0 uniform excess c 0 normalized margin 1/125
+p 1 2 surviving pieces 0
+p 2 3 surviving pieces 0
+p 3 4 surviving pieces 0
+p 4 17/4 surviving pieces 0
+p 17/4 5 surviving pieces 0
+p 5 5116201/1000000 surviving pieces 0
+profile 1/3 179/100 uniform excess c 0 normalized margin 27/10000
+p 1 2 surviving pieces 0
+p 2 3 surviving pieces 0
+p 3 4 surviving pieces 0
+p 4 17/4 surviving pieces 0
+p 17/4 5 surviving pieces 0
+p 5 5116201/1000000 surviving pieces 0
+profile 43/100 0 uniform excess c 3/20 normalized margin 1/100000
+p 1 2 surviving pieces 0
+p 2 57/20 surviving pieces 0
+p 57/20 3 surviving pieces 0
+p 3 77/20 surviving pieces 0
+p 77/20 4 surviving pieces 0
+p 4 17/4 surviving pieces 0
+p 17/4 97/20 surviving pieces 0
+p 97/20 5 surviving pieces 0
+p 5 5116201/1000000 surviving pieces 0
+periodwise dyadic exception: eta, beta, gamma, margins: 1/2000 23/50 179/100 3/500 1/1000
+periodwise dyadic exception: eta, beta, gamma, margins: 1/100 457/1000 44/25 1/10000 1/10000
+periodwise dyadic exception: eta, beta, gamma, margins: 1/20 56/125 41/25 1/10000 1/10000
+periodwise dyadic exception: eta, beta, gamma, margins: 1/10 109/250 151/100 1/10000 1/10000
+conditional-energy CS, binning and mixed-kernel checks 1620

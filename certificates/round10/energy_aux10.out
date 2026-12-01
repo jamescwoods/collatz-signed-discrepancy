@@ -1,0 +1,3 @@
+rounded convex lists and near-quadruples: 21 slopes, 1151402 quadruples
+adversarial signed-head/tail Cauchy-Schwarz checks: 80
+fixed mesh surface checks: 24840 near tuples; 141 exact Hessians
